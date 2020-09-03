@@ -1,1 +1,1 @@
-Project Description
+A web app that allows you to pick from and customize stylized HTML and CSS email templates. Simply pick a style, fill out you text and adjust a few settings, then click a button and copy the template into your email client to continue editing.

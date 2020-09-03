@@ -10,10 +10,3 @@
 * sierrais@email.sc.edu
 * jaf10@email.sc.edu
 * gerven@email.sc.edu
-
-## Roles
-* Manager
-* Editor
-* Tester
-* Researcher
-* Repo Master

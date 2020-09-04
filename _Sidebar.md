@@ -10,6 +10,6 @@ _______________________
 ### Personal Logs
 * Hagan
 * Erven
-* Monty
+* [Monty](https://github.com/SCCapstone/StyleMail/wiki/Monty-Personal-Log)
 * Stewart
 * [Farmer](https://github.com/SCCapstone/StyleMail/wiki/Farmer-Personal-Log)

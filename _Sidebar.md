@@ -8,7 +8,7 @@ _______________________
 * [Project Description](https://github.com/SCCapstone/StyleMail/wiki/Project-Description)
 
 ### Personal Logs
-* Hagan
+* [Hagan](https://github.com/SCCapstone/StyleMail/wiki/Kevin-Hagan-Personal-Log)
 * Erven
 * [Monty](https://github.com/SCCapstone/StyleMail/wiki/Monty-Personal-Log)
 * Stewart

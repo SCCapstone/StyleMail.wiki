@@ -6,7 +6,7 @@ Planned features include:
 * Linked watermark to StyleMail website at the bottom of every template
 * A Button to open a new email in the user's default email client (if they have one set) (mailto links)
 * A Button to copy and paste the user's chosen template into an email (clipboard.js)
-* Easy to navigate user interface and visually aesthetic website
+* Easy to navigate user interface and visually aesthetic website (React)
 * Project likely to be hosted in Github Pages
 * Code likely to be written in Brackets or Visual Studio Code
 * More features to be determined at a later time

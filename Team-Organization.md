@@ -1,5 +1,5 @@
 ## Meeting Time
-* 6pm on Wednesdays
+* 6pm on Wednesdays via Zoom
 
 ## Communication (Check at least once every day)
 * GroupMe & Email

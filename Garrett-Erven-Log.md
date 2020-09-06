@@ -1,1 +1,8 @@
-9/6/20
+8/30/20 - 9/6/20:
+* Created my personal log
+* Caught up on videos, deadlines, and documentation on the [CSCE 490 capstone website](https://capstone.cse.sc.edu/)
+* Working on an overall plan for the project
+* Hold a Zoom meeting with the team members to get everyone on the same page
+* The web app can be hosted in [Github pages](https://pages.github.com/) for free
+* HTML and CSS email templates can be created in [Microsoft Visual Studio Code](https://code.visualstudio.com/) or [Brackets](http://brackets.io/)
+* Image and gif assets can be sourced from [Canva](https://www.canva.com/q/pro/?v=2&msclkid=5c05161e68fb173ffe97494b282cab36&utm_source=bing&utm_medium=cpc&utm_campaign=REV_US_EN_CanvaPro_Branded_Tier1_Core_EM&utm_term=canva&utm_content=REV_US_EN_CanvaPro_Branded_Tier1_Canva_EM&gclid=CKff9OWp1esCFRTWDQodFGcHGA&gclsrc=ds) and [Giphy](https://giphy.com/)

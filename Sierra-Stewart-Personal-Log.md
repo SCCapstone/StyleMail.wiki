@@ -1,1 +1,1 @@
-Hey I made your page for you just to get you started!
+I created my personal log. I have also been watching the lecture videos and trying to get myself acquainted with working in Github.

@@ -3,6 +3,7 @@
 
 ## Communication (Check at least once every day)
 * GroupMe & Email
+* Phone for emergencies
 
 ## Contact Reference
 * kmhagan@email.sc.edu

@@ -9,7 +9,7 @@ _______________________
 
 ### Personal Logs
 * [Hagan](https://github.com/SCCapstone/StyleMail/wiki/Kevin-Hagan-Personal-Log)
-* Erven
+* [Erven](https://github.com/SCCapstone/StyleMail/wiki/Garrett-Erven-Log)
 * [Monty](https://github.com/SCCapstone/StyleMail/wiki/Monty-Personal-Log)
 * Stewart
 * [Farmer](https://github.com/SCCapstone/StyleMail/wiki/Farmer-Personal-Log)

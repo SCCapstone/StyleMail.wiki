@@ -1,13 +1,12 @@
 ## Meeting Time
-* 6pm on Wednesdays via Zoom
+* 6 PM on Wednesdays (video conference via Zoom)
 
 ## Communication (Check at least once every day)
 * GroupMe & Email
-* Phone for emergencies
 
 ## Contact Reference
-* kmhagan@email.sc.edu
-* omonty@email.sc.edu
-* sierrais@email.sc.edu
-* jaf10@email.sc.edu
-* gerven@email.sc.edu (803-627-3406)
+* Kevin Hagan: kmhagan@email.sc.edu
+* Olivia Monty: omonty@email.sc.edu
+* Sierra Stewart: sierrais@email.sc.edu
+* AJ Farmer: jaf10@email.sc.edu
+* Garrett Erven: gerven@email.sc.edu

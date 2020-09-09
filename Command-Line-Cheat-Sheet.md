@@ -8,8 +8,12 @@
 ## Mac
 
 ## Git
-To make changes to the project:  
+To push changes to the project files in the repo:  
 1.) `cd` into the directory of your project  
-2.) `git add`  
+2.) `git add .`  
 3.) `git commit -m "Message explaining what you changed"`  
 4.) `git push origin master`  
+
+To get the most recent version of project files from the repo:
+1.) `cd` into the directory of your project  
+2.) `git pull origin master`

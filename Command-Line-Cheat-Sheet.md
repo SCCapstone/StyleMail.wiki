@@ -14,6 +14,6 @@ To push changes to the project files in the repo:
 3.) `git commit -m "Message explaining what you changed"`  
 4.) `git push origin master`  
 
-To get the most recent version of project files from the repo:
+To get the most recent version of project files from the repo:  
 1.) `cd` into the directory of your project  
-2.) `git pull origin master`
+2.) `git pull origin master`  

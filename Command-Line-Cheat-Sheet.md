@@ -15,15 +15,15 @@ To initially set up the project on your computer:
 4.) `git remote add origin https://github.com/SCCapstone/StyleMail`  
 5.) Check to make sure it worked with `git remote -v` and then `git status`  
 6.) `git pull origin master`  
-
-
+  
+  
 To push changes to the project files in the repo:  
 1.) `cd` into the directory of your project  
 2.) `git add .`  
 3.) `git commit -m "Message explaining what you changed"`  
 4.) `git push origin master`  
-
-
+  
+  
 To pull the most recent version of project files from the repo:  
 1.) `cd` into the directory of your project  
 2.) `git pull origin master`  

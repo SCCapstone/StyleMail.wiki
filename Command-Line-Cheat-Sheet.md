@@ -8,11 +8,13 @@
 ## Mac
 
 ## Git
-To initially set up the project on your computer:
-1.) Make a new folder on your computer where you want the project files to be
-2.) `cd` into the new folder(directory) you created using the terminal
-3.) `git init`
-4.) `git remote add origin .git`
+To initially set up the project on your computer:  
+1.) Make a new folder on your computer where you want the project files to be  
+2.) `cd` into the new folder(directory) you created using the terminal  
+3.) `git init`  
+4.) `git remote add origin https://github.com/SCCapstone/StyleMail`
+5.) Check to make sure it worked with `git remote -v` and then `git status`
+6.) `git pull origin master`
 
 To push changes to the project files in the repo:  
 1.) `cd` into the directory of your project  

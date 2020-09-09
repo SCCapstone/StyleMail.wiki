@@ -1,5 +1,5 @@
 ## Windows
-`cd` Changes the current directory
+`cd` Changes the current directory\n
 `dir` Shows all files in the directory
 `ipconfig` Shows you IP addresses and other important network info
 `cls` Clears the terminal

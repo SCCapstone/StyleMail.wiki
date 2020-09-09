@@ -13,3 +13,6 @@ _______________________
 * [Monty](https://github.com/SCCapstone/StyleMail/wiki/Monty-Personal-Log)
 * [Stewart](https://github.com/SCCapstone/StyleMail/wiki/Sierra-Stewart-Personal-Log)
 * [Farmer](https://github.com/SCCapstone/StyleMail/wiki/Farmer-Personal-Log)
+
+### Resources
+* * [Command Line]()

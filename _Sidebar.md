@@ -15,4 +15,4 @@ _______________________
 * [Farmer](https://github.com/SCCapstone/StyleMail/wiki/Farmer-Personal-Log)
 
 ### Resources
-* * [Command Line]()
+* [Command Line](https://github.com/SCCapstone/StyleMail/wiki/Command-Line-Cheat-Sheet)

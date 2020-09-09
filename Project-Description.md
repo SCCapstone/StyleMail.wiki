@@ -11,3 +11,5 @@ Planned features include:
 * Project likely to be hosted in Github Pages
 * Code likely to be written in Brackets or Visual Studio Code
 * More features to be determined at a later time
+
+The initial focus of templates will be on digital e-cards such as birthday cards, thank you cards, holiday cards, etc. (After the application supports e-cards-and if there is enough time to allow-we will add support for other mediums such as memos, email stationary, etc.)

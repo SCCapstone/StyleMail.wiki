@@ -1,9 +1,9 @@
-Name:
+Name:  
 Professional Title
 
-Photo:
+Photo:  
 
-Personal History:
+Personal History:  
 Age  
 Income  
 Education  

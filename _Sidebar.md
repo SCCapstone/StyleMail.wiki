@@ -14,6 +14,12 @@ _______________________
 * [Stewart](https://github.com/SCCapstone/StyleMail/wiki/Sierra-Stewart-Personal-Log)
 * [Farmer](https://github.com/SCCapstone/StyleMail/wiki/Farmer-Personal-Log)
 
+###Personas
+* [Persona 1]()
+* [Persona 2]()
+* [Persona 3]()
+* [User Stories]()
+
 ### Resources
 * [Downloads]()
 * [Command Line](https://github.com/SCCapstone/StyleMail/wiki/Command-Line-Cheat-Sheet)

@@ -6,6 +6,7 @@ As Patti, I want an ability to choose a template pertaining to an occasion so th
 As Patti, I want to be able to send digital greeting and holiday cards so that I can send cards to and keep in touch with family, friends, and loved ones instantly via email.
 
 **User Story 3:**  
+As Patti, I want to be able to save or print copies of my old cards so that I can have them forever.  
 
 **User Stories 4-6 focus on [Bethany Powers](https://github.com/SCCapstone/StyleMail/wiki/Persona-2:-Bethany-Powers), an event planner that wants to send digital invites to the events she plans.**  
 **User Story 4:**  

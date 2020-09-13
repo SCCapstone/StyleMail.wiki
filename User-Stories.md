@@ -18,7 +18,7 @@ As Bethany, I want to be able to quickly generate and distribute invitations to 
 **User Story 6:**  
 As Bethany, I want to be able to save the greeting card designs and templates that I create so that I can use the same design for multiple clients of my business.  
 
-**User Stories 7-9 focus on [Clark Hess](https://github.com/SCCapstone/StyleMail/wiki/Persona-3:-Clark-Hess), a human resources manager that wants to create a professional business email template to spice up his email correspondence.**
+**User Stories 7-9 focus on [Clark Hess](https://github.com/SCCapstone/StyleMail/wiki/Persona-3:-Clark-Hess), a human resources manager that wants to create a professional business email template to spice up his email correspondence.**  
 **User Story 7:**  
 As Clark, I want an app that can handle my email templates where I can customize them and apply them easily to every email I send, whether that be for business or just a casual situation.  
 

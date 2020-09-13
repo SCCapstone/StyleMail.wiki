@@ -1,6 +1,7 @@
 **Name:** Clark Hess  
 **Professional Title:** HR Manager  
 **Photo:**  
+  <img src="https://lh3.googleusercontent.com/_ZcltDZulliQFkpEhi561ocNPCmj9eq1ock7QRqP1r3Bh8IlTezBwf_qywj8mLPQsjSbw8alnVpgP7MZ51C1wQ096ZDHkpSoCZu1e7cP34AUio7W8njfng9-mnpVf-3ampQShkU4" height=300 width=450/>  
 **Age:** 36  
 **Income:** 95k  
 **Education:** Bachelor’s Degree in Human Resources Management from University of Pennsylvania  

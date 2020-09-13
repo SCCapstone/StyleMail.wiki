@@ -1,0 +1,7 @@
+**Name:** Clark Hess  
+**Professional Title:** HR Manager  
+**Photo:**  
+**Age:** 36  
+**Income:** 95k  
+**Education:** Bachelor’s Degree in Human Resources Management from University of Pennsylvania  
+**Story & Goals:** Clark is a human resources manager at Apple, who is just getting started on his new promotion. Clark is a very outgoing and social person who continually contacts employees and new job applicants. He is well known by his colleagues around the company and has an excellent reputation with the company executives. Clark isn't the best at technology, but he knows enough to get by. Because of his recent promotion, Clark needs more professional looking emails to send to higher management and employees. Additionally, Clark is married and has two young boys that are in middle school. Clark also handles email communications for his son's little league baseball team. Clark needs a tool that can create a formatted email template while also allowing him to input his necessary contact information such as his name, company name, phone number, address, and return email address. He would also need to change the overall template's colors and style to match his needs or match his employer's company color.

@@ -16,8 +16,8 @@ _______________________
 
 ### Personas
 * [Persona 1: Patti Arnold](https://github.com/SCCapstone/StyleMail/wiki/Persona-1)
-* [Persona 2](https://github.com/SCCapstone/StyleMail/wiki/Persona-2)
-* [Persona 3](https://github.com/SCCapstone/StyleMail/wiki/Persona-3)
+* [Persona 2: Bethany Powers](https://github.com/SCCapstone/StyleMail/wiki/Persona-2)
+* [Persona 3: Clark Hess](https://github.com/SCCapstone/StyleMail/wiki/Persona-3)
 * [User Stories](https://github.com/SCCapstone/StyleMail/wiki/User-Stories)
 
 ### Resources

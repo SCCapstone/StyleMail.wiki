@@ -1,6 +1,7 @@
 **Name:** Patti Arnold  
 **Professional Title:** Hair Stylist at Supercuts  
 **Photo:**  
+  <img src="https://lh4.googleusercontent.com/U2NKTgk2QqxlUSLvOM_bwC_vyJ1DktLhlRWTVU-wDcnTifh2k9PeiuRCpMczOgOdVgdksFkdI5Z91Os5oZ03VfOC8DRzFv4bQGf4ChkLjcIh1VlBG1SouGIx61z5iNuE_dWMX_6x" height=300 width=300/>  
 **Age:** 57  
 **Income:** $33K a year  
 **Education:** Bristol Eastern High School Class of 1981  

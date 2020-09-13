@@ -1,0 +1,7 @@
+**Name:** Bethany Powers  
+**Professional Title:** Event/Wedding Planner  
+**Photo:**  
+**Age:** 27 years old  
+**Income:** $55k a year  
+**Education:** Bachelor’s Degree in Hospitality and Public Relations from University of Texas - San Antonio  
+**Story:** Bethany is a 27 year old mother of a three year old, Scout, and a month old baby, Graysen. She is an event planner, mainly focusing on weddings and her husband, Patrick, is a pastor of a local church in their town. Bethany and Patrick spend every day pouring into others and being a light in each person’s life. Their utmost goal is to always help others meet their goals and see their worth and value. Bethany started her own small event planning business and has recently found that they are a bit behind the times with everything being physical. She decided that turning to electronic mailings will not only save her money and resources, but also allow for a quicker turnout for her customers. After looking into many different options, Bethany found StyleMail was exactly what she was looking for in an application. She will be using StyleMail to send out personalized evites to her customers to cover all the different events that her company plans.

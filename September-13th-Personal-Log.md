@@ -1,1 +1,0 @@
-This week, I researched and shared resources for prototyping applications: Figma and Proto.io. I attended the Zoom meeting on Friday with the team. I also create user stories for Bethany and Clark.

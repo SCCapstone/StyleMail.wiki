@@ -1,6 +1,7 @@
 **Name:** Bethany Powers  
 **Professional Title:** Event/Wedding Planner  
 **Photo:**  
+  <img src="https://lh3.googleusercontent.com/qQFcMOlEl-veJWMcUXp5sm4giFqyV6ylNzGxoMLuDTvsc6i1KL_PdBNwZQAh0IAJajNwI21tBFpjUJWJQsEglHbFazT2CcIaUSGjSiQGtsmYVndYJjb8RpuFihx2SBVaqomAC-LX" height=400 width=300/>  
 **Age:** 27 years old  
 **Income:** $55k a year  
 **Education:** Bachelor’s Degree in Hospitality and Public Relations from University of Texas - San Antonio  

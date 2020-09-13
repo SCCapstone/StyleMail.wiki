@@ -15,9 +15,9 @@ _______________________
 * [Farmer](https://github.com/SCCapstone/StyleMail/wiki/Farmer-Personal-Log)
 
 ### Personas
-* [Persona 1: Patti Arnold](https://github.com/SCCapstone/StyleMail/wiki/Persona-1)
-* [Persona 2: Bethany Powers](https://github.com/SCCapstone/StyleMail/wiki/Persona-2)
-* [Persona 3: Clark Hess](https://github.com/SCCapstone/StyleMail/wiki/Persona-3)
+* [Persona 1: Patti Arnold](https://github.com/SCCapstone/StyleMail/wiki/Persona-1:-Patti-Arnold)
+* [Persona 2: Bethany Powers](https://github.com/SCCapstone/StyleMail/wiki/Persona-2:-Bethany-Powers)
+* [Persona 3: Clark Hess](https://github.com/SCCapstone/StyleMail/wiki/Persona-3:-Clark-Hess)
 * [User Stories](https://github.com/SCCapstone/StyleMail/wiki/User-Stories)
 
 ### Resources

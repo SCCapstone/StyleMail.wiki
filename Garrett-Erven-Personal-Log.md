@@ -6,3 +6,11 @@
 * I think the web app can be hosted in [Github pages](https://pages.github.com/) for free
 * I think HTML and CSS email templates can be created in [Microsoft Visual Studio Code](https://code.visualstudio.com/) or [Brackets](http://brackets.io/)
 * I think image and gif assets can be sourced from [Canva](https://www.canva.com/q/pro/?v=2&msclkid=5c05161e68fb173ffe97494b282cab36&utm_source=bing&utm_medium=cpc&utm_campaign=REV_US_EN_CanvaPro_Branded_Tier1_Core_EM&utm_term=canva&utm_content=REV_US_EN_CanvaPro_Branded_Tier1_Canva_EM&gclid=CKff9OWp1esCFRTWDQodFGcHGA&gclsrc=ds) and [Giphy](https://giphy.com/)
+
+9/7/20 - 9/13/20
+* Hosted and moderated a Zoom meeting for the team to plan for upcoming tasks and deadlines
+* Delegated tasks for the persona and user stories milestone
+* Contributed to user stories
+* Revamped Wiki pages to be cleaner and more organized
+* Replied to issues on Github and acted as an intermediary between professor and the team regarding issues
+* Began a Codecademy web development course

@@ -18,3 +18,15 @@
 9/14/20 - 9/20/20
 * Created a Figma project for mocking up a basic prototype of the user interface of the web app
 * Working on scheduling a meeting with team to finalize plans for Figma prototype and design milestone
+
+9/21/20 - 9/27/20
+
+9/28/20 - 10/4/20
+
+10/5/20 - 10/11/20
+
+10/12/20 - 10/18/20
+
+10/19/20 - 10/25/20
+
+10/26/20 - 11/1/20

@@ -14,3 +14,6 @@
 * Revamped Wiki pages to be cleaner and more organized
 * Replied to issues on Github and acted as an intermediary between professor and the team regarding issues
 * Began a Codecademy web development course
+
+9/14/20 - 9/20/20
+* Created a Figma project for mocking up a basic prototype of the user interface of the web app

@@ -8,3 +8,8 @@
 * Attended group meeting on the 11th.
 * Created the Persona of Clark and his user story.
 * Continued working on JS.
+
+## September 22
+* Continued working on JS
+* Reviewed HTML and CSS
+* Started work on Figma with the group.

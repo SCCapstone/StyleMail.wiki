@@ -1,4 +1,4 @@
-All designs were created in [Figma](https://www.figma.com/). Click on the links to see the mockups.
+All designs were created in the wireframing and design tool [Figma](https://www.figma.com/). Click on the links to see the mockups.
 
 # Color Palette
 

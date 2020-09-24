@@ -1,3 +1,6 @@
+# Color Palette
+
+
 # Home/Landing Page
 **Mockup:** [https://www.figma.com/file/mDhx9mOmfjJ9rrlQ56Ezwr/Home-Landing-Page](https://www.figma.com/file/mDhx9mOmfjJ9rrlQ56Ezwr/Home-Landing-Page)  
 **Description:** explains what that screen is used for  

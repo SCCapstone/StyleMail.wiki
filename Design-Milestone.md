@@ -1,39 +1,39 @@
 # Home/Landing Page
-Mockup: [https://www.figma.com/file/mDhx9mOmfjJ9rrlQ56Ezwr/Home-Landing-Page](https://www.figma.com/file/mDhx9mOmfjJ9rrlQ56Ezwr/Home-Landing-Page)  
-Description:
+**Mockup:** [https://www.figma.com/file/mDhx9mOmfjJ9rrlQ56Ezwr/Home-Landing-Page](https://www.figma.com/file/mDhx9mOmfjJ9rrlQ56Ezwr/Home-Landing-Page)  
+**Description:**
 
 # Sign Up/Sign In Page
-Mockup: [https://www.figma.com/file/T497M5aEHeQKR0It7XvsuP/Sign-Up-Sign-In-Page](https://www.figma.com/file/T497M5aEHeQKR0It7XvsuP/Sign-Up-Sign-In-Page)  
-Description: From the Home page, you will be asked to sign into your account. From here, if you are a returning client, then you can enter your email address and password from when you created your account. If the client used his/her social media to sign up, then they can sign in with Facebook, Google, or Twitter. If the user has not yet made an account, then they can click on the link to “Get Started” and create an account. The other option is for a returning user to click on the link to the “Forgot Password” page if the user needs their login information send back to them to reset their password. On the “Get Started” page, the user will enter their name, email address, and password. Then they will agree to the terms, linked for the user to read the terms and the privacy policy. Users also have the option to sign up with Facebook, Google, and Twitter. If a user accidentally clicked on this link when they already have a password, then they can use the “Sign In” link at the bottom of the page.  
+**Mockup:** [https://www.figma.com/file/T497M5aEHeQKR0It7XvsuP/Sign-Up-Sign-In-Page](https://www.figma.com/file/T497M5aEHeQKR0It7XvsuP/Sign-Up-Sign-In-Page)  
+**Description:** From the Home page, you will be asked to sign into your account. From here, if you are a returning client, then you can enter your email address and password from when you created your account. If the client used his/her social media to sign up, then they can sign in with Facebook, Google, or Twitter. If the user has not yet made an account, then they can click on the link to “Get Started” and create an account. The other option is for a returning user to click on the link to the “Forgot Password” page if the user needs their login information send back to them to reset their password. On the “Get Started” page, the user will enter their name, email address, and password. Then they will agree to the terms, linked for the user to read the terms and the privacy policy. Users also have the option to sign up with Facebook, Google, and Twitter. If a user accidentally clicked on this link when they already have a password, then they can use the “Sign In” link at the bottom of the page.  
 
 If the user clicked on “Forgot Password”, then they are prompted to enter their email to get sent instructions on resetting their password. If they clicked on this accidentally, then they can click on the link to “Get Started” and create an account.
 
 # Profile Edit Page
-Mockup: [https://www.figma.com/file/70uKSyAngWl9iBGU1kV3Rr/Profile-Edit-Page](https://www.figma.com/file/70uKSyAngWl9iBGU1kV3Rr/Profile-Edit-Page)  
-Description:
+**Mockup:** [https://www.figma.com/file/70uKSyAngWl9iBGU1kV3Rr/Profile-Edit-Page](https://www.figma.com/file/70uKSyAngWl9iBGU1kV3Rr/Profile-Edit-Page)  
+**Description:**
 
 # Privacy Policy/Terms of Use Page
-Mockup: [https://www.figma.com/file/GjDqE8d97zvkQi087aTyti/Privacy-Policy-Terms-of-Use-Page](https://www.figma.com/file/GjDqE8d97zvkQi087aTyti/Privacy-Policy-Terms-of-Use-Page)  
-Description: On the Terms of Use page, the user is able to read through the different requirements that correspond with the StyleMail website. If the user has any questions about the terms, then they are linked to the “Contact Us” page. The bottom of the Terms page briefly mentions the Privacy policy and the link for the user to click on to follow the page to the full Privacy Policy.  
+**Mockup:** [https://www.figma.com/file/GjDqE8d97zvkQi087aTyti/Privacy-Policy-Terms-of-Use-Page](https://www.figma.com/file/GjDqE8d97zvkQi087aTyti/Privacy-Policy-Terms-of-Use-Page)  
+**Description:** On the Terms of Use page, the user is able to read through the different requirements that correspond with the StyleMail website. If the user has any questions about the terms, then they are linked to the “Contact Us” page. The bottom of the Terms page briefly mentions the Privacy policy and the link for the user to click on to follow the page to the full Privacy Policy.  
 
 When reading through the Privacy Policy, the user is also prompted to click on the “Contact Us” link to take them to the form if they have any questions regarding the Privacy Policy.
 
 # Help/Contact Page
-Mockup: [https://www.figma.com/file/oqx54dGaVBhJMPM2KMDYtE/About-Help-Contact-Page](https://www.figma.com/file/oqx54dGaVBhJMPM2KMDYtE/About-Help-Contact-Page)  
-Description:  The “Contact Us” form is used by the user to be able to reach the StyleMail company. They are prompted to enter their name, email, phone number, reason for contacting, and their message. Then they can send their message. Following these prompts, they are then able to submit their message.  
+**Mockup:** [https://www.figma.com/file/oqx54dGaVBhJMPM2KMDYtE/About-Help-Contact-Page](https://www.figma.com/file/oqx54dGaVBhJMPM2KMDYtE/About-Help-Contact-Page)  
+**Description:**  The “Contact Us” form is used by the user to be able to reach the StyleMail company. They are prompted to enter their name, email, phone number, reason for contacting, and their message. Then they can send their message. Following these prompts, they are then able to submit their message.  
 
 # Templates List Page
-Mockup: [https://www.figma.com/file/imFPgNvFRhpzGoohTDD2RK/Templates-List-Page](https://www.figma.com/file/imFPgNvFRhpzGoohTDD2RK/Templates-List-Page)  
-Description:
+**Mockup:** [https://www.figma.com/file/imFPgNvFRhpzGoohTDD2RK/Templates-List-Page](https://www.figma.com/file/imFPgNvFRhpzGoohTDD2RK/Templates-List-Page)  
+**Description:**
 
 # Saved Templates Page
-Mockup: [https://www.figma.com/file/W6gWvSePzDuOCThW9RAkh2/Saved-Templates-Page](https://www.figma.com/file/W6gWvSePzDuOCThW9RAkh2/Saved-Templates-Page)  
-Description:
+**Mockup:** [https://www.figma.com/file/W6gWvSePzDuOCThW9RAkh2/Saved-Templates-Page](https://www.figma.com/file/W6gWvSePzDuOCThW9RAkh2/Saved-Templates-Page)  
+**Description:**
 
 # Template Customization Page
-Mockup: [https://www.figma.com/file/xQnsyWBsotNECLQw34r34b/Template-Customization-Page](https://www.figma.com/file/xQnsyWBsotNECLQw34r34b/Template-Customization-Page)  
-Description:
+**Mockup:** [https://www.figma.com/file/xQnsyWBsotNECLQw34r34b/Template-Customization-Page](https://www.figma.com/file/xQnsyWBsotNECLQw34r34b/Template-Customization-Page)  
+**Description:**
 
 # Template Share/Save Page
-Mockup: [https://www.figma.com/file/Lxac6uCrLWULMsLyvukvYM/Template-Share-Save-Page](https://www.figma.com/file/Lxac6uCrLWULMsLyvukvYM/Template-Share-Save-Page)  
-Description:
+**Mockup:** [https://www.figma.com/file/Lxac6uCrLWULMsLyvukvYM/Template-Share-Save-Page](https://www.figma.com/file/Lxac6uCrLWULMsLyvukvYM/Template-Share-Save-Page)  
+**Description:**

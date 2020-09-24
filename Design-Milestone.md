@@ -1,3 +1,5 @@
+All designs were created in [Figma](https://www.figma.com/)
+
 # Color Palette
 
 

@@ -20,7 +20,7 @@ _______________________
 * [Persona 3: Clark Hess](https://github.com/SCCapstone/StyleMail/wiki/Persona-3:-Clark-Hess)
 * [User Stories](https://github.com/SCCapstone/StyleMail/wiki/User-Stories)
 
-###Design Milestone
+### Design Milestone
 * [Design Milestone](https://github.com/SCCapstone/StyleMail/wiki/Design-Milestone)
 
 ### Resources

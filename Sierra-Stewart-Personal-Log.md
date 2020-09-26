@@ -1,3 +1,5 @@
+# September 26, 2020
+This week, I set up the Zoom call for our meeting on Wednesday at 4 p.m. I also chose the color scheme and created the logo for our application. Finally, I worked in Figma to create the Home/Landing Page for our application.
 # September 20, 2020
 I created my Figma account and worked on some tutorials, so I can assist in the creation of our prototype this week.
 # September 12, 2020

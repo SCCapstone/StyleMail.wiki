@@ -30,11 +30,11 @@ When reading through the Privacy Policy, the user is also prompted to click on t
 
 # Templates List Page
 **Mockup:** [https://www.figma.com/file/imFPgNvFRhpzGoohTDD2RK/Templates-List-Page](https://www.figma.com/file/imFPgNvFRhpzGoohTDD2RK/Templates-List-Page)  
-**Description:** explains what that screen is used for  
+**Description:** This page lists all available templates and allows the user to pick the template that the wish to customize. They have the option to start out fresh with a blank canvas or to pick a prefabricated template. They can scroll through all the available templates, or they can search for a template by name. After they pick their desired template, they will be brought to the template customization page.   
 
 # Saved Templates Page
 **Mockup:** [https://www.figma.com/file/W6gWvSePzDuOCThW9RAkh2/Saved-Templates-Page](https://www.figma.com/file/W6gWvSePzDuOCThW9RAkh2/Saved-Templates-Page)  
-**Description:** explains what that screen is used for  
+**Description:** This page shows all the templates that the user has previously saved. Templates can be saved while the user is customizing the template on the Template Customization Page. This feature allows the user to view all of their favorite templates in one place.   
 
 # Template Customization Page
 **Mockup:** [https://www.figma.com/file/xQnsyWBsotNECLQw34r34b/Template-Customization-Page](https://www.figma.com/file/xQnsyWBsotNECLQw34r34b/Template-Customization-Page)  

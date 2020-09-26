@@ -34,7 +34,7 @@ When reading through the Privacy Policy, the user is also prompted to click on t
 
 # Saved Templates Page
 **Mockup:** [https://www.figma.com/file/W6gWvSePzDuOCThW9RAkh2/Saved-Templates-Page](https://www.figma.com/file/W6gWvSePzDuOCThW9RAkh2/Saved-Templates-Page)  
-**Description:** This page shows all the templates that the user has previously saved. Templates can be saved while the user is customizing the template on the Template Customization Page. This feature allows the user to view all of their favorite templates in one place.   
+**Description:** This page shows all the templates that the user has previously saved. They can either scroll through the list of saved templates or search by the templates name. The user can re-arrange the order of the templates by clicking and dragging on the icon next to the template. Additionally, the user can choose to search by date by clicking on the sort button.    
 
 # Template Customization Page
 **Mockup:** [https://www.figma.com/file/xQnsyWBsotNECLQw34r34b/Template-Customization-Page](https://www.figma.com/file/xQnsyWBsotNECLQw34r34b/Template-Customization-Page)  

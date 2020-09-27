@@ -16,7 +16,7 @@ If the user clicked on “Forgot Password”, then they are prompted to enter th
 
 # Profile Edit Page
 **Mockup:** [https://www.figma.com/file/70uKSyAngWl9iBGU1kV3Rr/Profile-Edit-Page](https://www.figma.com/file/70uKSyAngWl9iBGU1kV3Rr/Profile-Edit-Page)  
-**Description:** explains what that screen is used for  
+**Description:** On the Profile Page, the user is able to view the information they provided when creating their account. This page is only accessible for account holders. They are able to change any aspect of their account information including their name, email, location, profile picture, and password.
 
 # Privacy Policy/Terms of Use Page
 **Mockup:** [https://www.figma.com/file/GjDqE8d97zvkQi087aTyti/Privacy-Policy-Terms-of-Use-Page](https://www.figma.com/file/GjDqE8d97zvkQi087aTyti/Privacy-Policy-Terms-of-Use-Page)  

@@ -43,3 +43,8 @@ When reading through the Privacy Policy, the user is also prompted to click on t
 # Template Share/Save Page
 **Mockup:** [https://www.figma.com/file/Lxac6uCrLWULMsLyvukvYM/Template-Share-Save-Page](https://www.figma.com/file/Lxac6uCrLWULMsLyvukvYM/Template-Share-Save-Page)  
 **Description:** explains what that screen is used for  
+
+# Walkthrough
+The typical walkthrough of the application is that the user will begin at the home/landing page and choose the option to "Sign In" (if they are registered) or "Create Account" (if they are not yet registered). Both of these options will navigate them to the sign up/sign in page where they can sign in with their set username and password (or with an external service such as Google). If the user has forgotten their password, they will be able to click the link "Forgot Password?" to reset their password via email. Or the user will scroll down to create an account with their name, email address, and password if they have not yet registered.  
+After logging in, the user will be taken to the Templates List Page where they will see a grid of thumbnails and titles as previews for each of the available email templates. The user can either click on the thumbnail of their desired template to begin customizing the template in the Template Customization Page or click on the "Favorite templates" button to be taken to the Saved Templates Page which lists all of their favorites templates for quick and easy access to their most frequently used templates which they have chosen to favorite.
+At any time during the user's experience, they will be able to navigate to the Templates List Page, the Saved Templates Page, the Privacy Policy/Terms of Use Page, the About/Help/Contact Page, 

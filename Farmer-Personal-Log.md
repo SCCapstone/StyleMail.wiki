@@ -9,7 +9,13 @@
 * Created the Persona of Clark and his user story.
 * Continued working on JS.
 
-## September 22
+## September 22nd
 * Continued working on JS
 * Reviewed HTML and CSS
 * Started work on Figma with the group.
+
+## September 27th
+* Attended group meeting.
+* Created the Profile Page on Figma.
+* Created writeup for Profile Page.
+* Continued work on JS

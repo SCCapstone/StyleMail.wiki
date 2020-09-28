@@ -38,7 +38,7 @@ When reading through the Privacy Policy, the user is also prompted to click on t
 
 # Template Customization Page
 **Mockup:** [https://www.figma.com/file/xQnsyWBsotNECLQw34r34b/Template-Customization-Page](https://www.figma.com/file/xQnsyWBsotNECLQw34r34b/Template-Customization-Page)  
-**Description:** explains what that screen is used for  
+**Description:** The Template Customization Page is used for allowing the user to edit the text in the body of their message and also to provide some more details on the styling of the template the user has chosen for their message. The title of the template the user has chosen along with its font family, font color, background color, and image are defined to the user. An expandable text area is also provided for the user to compose their message. Finally, there are buttons located at the bottom of the page for the user to either cancel their creation (and be taken back to the Template List Page) or finish and continue to the Template Share/Save Page. Just as with many other of the mockup pages, there is a navigation bar at the very top of the page with options to navigate to commonly needed pages such as the Templates List Page, Saved Templates Page, Help/About/Contact Page, Profile Edit Page, and an option to sign out of the web app if the user is finished creating and sending StyleMail messages.
 
 # Template Share/Save Page
 **Mockup:** [https://www.figma.com/file/Lxac6uCrLWULMsLyvukvYM/Template-Share-Save-Page](https://www.figma.com/file/Lxac6uCrLWULMsLyvukvYM/Template-Share-Save-Page)  

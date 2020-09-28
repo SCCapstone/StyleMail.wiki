@@ -1,4 +1,4 @@
-All designs were created in the wireframing and design tool [Figma](https://www.figma.com/). Click on the links below to see the mockups for each page. The mockups and designs provided are preliminary and therefore subject to change.
+All designs were created in the wireframing and design tool [Figma](https://www.figma.com/). Click on the links below to see the mockups for each page. The mockups and designs provided are preliminary and therefore subject to change later in the development process.
 
 # Color Palette
 <img src="https://github.com/SCCapstone/StyleMail/blob/master/StyleMail%20Logo.jpg" height=370 width=500/>

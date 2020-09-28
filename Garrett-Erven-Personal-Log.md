@@ -20,7 +20,11 @@
 * Working on scheduling a meeting with team to finalize plans for Figma prototype and design milestone
 
 9/21/20 - 9/27/20
-* 
+* Watched Design Lecture video
+* Met with the team over Zoom to delegate work for the Design Milestone
+* Learned a little about how to create mockups/prototypes with Figma
+* Designed the Template Customization Page and the Template Save/Share Page in Figma
+* Continued learning web development through Codecademy course
 
 9/28/20 - 10/4/20
 * 

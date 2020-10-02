@@ -1,3 +1,6 @@
+**October 4th, 2020**
+Continued to work on React and JavaScript to prepare for the Research Milestone. Created my own personal repo for the deliverable of this milestone. Created a shared Google Doc with rest of the team to continue to work on the Requirements milestone and have all files consolidated.
+
 **September 27th, 2020**
 Watched the Design Principles lecture. Created the Sign In/Sign Up Figma page, Forgot Password page, Terms Page, Privacy Policy Page, and the Contact Us Form. Posted writeups for each of the pages just listed. Attended group zoom call. Continued working with JavaScript and HTML.
 

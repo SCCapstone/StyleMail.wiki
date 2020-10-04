@@ -18,5 +18,5 @@
 4. Continued learning HTML and CSS 
 
 # October 3rd, 2020
-
+1. Continued to work on Learning HTML/CSS, in addition, to react for the research milestone 
 

@@ -1,3 +1,5 @@
+# October 4, 2020
+This week, I have been working on my Research milestone with the React application that is to be turned in on October 11, 2020.
 # September 26, 2020
 This week, I set up the Zoom call for our meeting on Wednesday at 4 p.m. and I also attended the meeting. I watched the lecture video for this week. I also chose the color scheme and created the logo for our application. Finally, I worked in Figma to create the Home/Landing Page for our application and wrote the write-up for the page in the Wiki page of our repo.
 # September 20, 2020

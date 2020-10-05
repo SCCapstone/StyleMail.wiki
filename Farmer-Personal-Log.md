@@ -19,3 +19,7 @@
 * Created the Profile Page on Figma.
 * Created writeup for Profile Page.
 * Continued work on JS
+
+## October 4th
+* Continued work on React and js.
+* Continued work on milestone 3.

@@ -26,8 +26,9 @@
 * Designed the Template Customization Page and the Template Save/Share Page in Figma
 * Continued learning web development through Codecademy course
 
-9/28/20 - 10/4/20
-* 
+9/28/20 - 10/4/20  
+* Continued drafting requirements milestone collaboratively in Google Doc
+* Began assembling work for the research milestone
 
 10/5/20 - 10/11/20
 * 

@@ -9,7 +9,7 @@
 
 ## Git
 To initially set up the project on your computer:  
-1.) `cd` into the folder(directory) where your project files are/will be
+1.) `cd` into the folder(directory) where your project files are/will be  
 2.) `git init` to create the local repo  
 3.) `git remote add origin https://github.com/SCCapstone/StyleMail` to connect to the remote repo !CHANGE THE LINK TO THE LINK FOR THE NEW REPO YOU CREATED!  
 4.) Check to make sure it worked with `git remote -v` and then `git status`  

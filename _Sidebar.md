@@ -22,7 +22,7 @@ _______________________
 
 ### Milestones
 * [Design Milestone](https://github.com/SCCapstone/StyleMail/wiki/Design-Milestone)
-* [Requirements Milestone]()
+* [Requirements Milestone](https://github.com/SCCapstone/StyleMail/wiki/Requirements-Milestone)
 
 ### Resources
 * [Downloads]()

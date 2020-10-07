@@ -17,7 +17,7 @@ To initially set up the project on your computer:
   
 To push changes to the project files in the repo:  
 1.) `cd` into the folder(directory) of your project in the terminal  
-2.) `git add .` to add all of the changes  
+2.) `git add .` to add all of the changes to all of the project files  
 3.) `git commit -m "Message explaining what you changed"` to commit the changes to the local repo  
 4.) `git push origin master` to push your commit to the remote repo  
   

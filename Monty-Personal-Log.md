@@ -1,5 +1,5 @@
 **October 11th, 2020**
-Watched the Development Methodologies lecture. Continued working through React JS tutorials and researched concepts interested in incorporating within my Research milestone. Completed and uploaded my Research milestone. Attended/participated with team meeting over zoom. Contributed and worked on listing requirements for the Requirements milestone. I worked on all listed pages within the Requirements milestone.
+Watched the Development Methodologies lecture. Continued working through React JS tutorials and researched concepts interested in incorporating within my Research milestone. Completed and uploaded my Research milestone. Attended/participated with team meeting over zoom. Contributed and worked on listing requirements for the Requirements milestone. I worked on all listed pages within the Requirements milestone. Personal Repo: https://github.com/SCCapstone/m3-oliviaamontyy.git
 
 **October 4th, 2020**
 Continued to work on React and JavaScript to prepare for the Research Milestone. Created my own personal repo for the deliverable of this milestone. Created a shared Google Doc with rest of the team to continue to work on the Requirements milestone and have all files consolidated.

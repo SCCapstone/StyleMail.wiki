@@ -10,7 +10,7 @@ Proof of Concept requirements have been **bolded** below and have been added to 
 1.5. **Users will be able to view preview images of a few sample templates that could be created using StyleMail**  
 1.6. **Users will be able to read a small paragraph summary of StyleMail’s main features**  
 
-2. Sign in / Sign up  
+2. Sign In / Sign Up  
 2.1. Users can sign in  
 2.1.1. Users will sign in with an email address from first creating account  
 2.1.2. Users will sign in with password from first creating account  

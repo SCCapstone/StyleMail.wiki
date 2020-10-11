@@ -1,4 +1,4 @@
-#Octover 10th, 2020
+# Octover 10th, 2020
 1. Continued learning React and started learning firebase, 
 2. Finished research milestone 
 3. Met with the team via zoom, to talk about requirements 

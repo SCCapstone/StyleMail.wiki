@@ -8,22 +8,22 @@
 ## Mac
 
 ## Git
-To initially set up the project on your computer:  
+**To initially set up the project on your computer:**  
 1.) `cd` into the folder(directory) where your project files are/will be  
 2.) `git init` to create the local repo  
 3.) `git remote add origin https://github.com/SCCapstone/StyleMail` to connect to the remote repo !CHANGE THE LINK TO THE LINK FOR THE NEW REPO YOU CREATED!  
 4.) Check to make sure it worked with `git remote -v` and then `git status`  
 5.) `git pull origin master` to download the most recent project files if there are any (they will appear in the folder after you run this)  
   
-To push changes to the project files in the repo:  
+**To push changes to the project files in the repo:**  
 1.) `cd` into the folder(directory) of your project in the terminal  
 2.) `git add .` to add all of the changes to all of the project files  
 3.) `git commit -m "Message explaining what you changed"` to commit the changes to the local repo  
 4.) `git push origin master` to push your commit to the remote repo  
 
-To force push changes to project files in the repo:  
+**To force push changes to project files in the repo:**  
 `git push -f origin master` WARNING: WILL OVERRIDE ANY CHANGES IN THE REMOTE REPO YOU HAVE NOT PULLED TO YOUR LOCAL REPO  
   
-To pull the most recent version of project files from the repo:  
+**To pull the most recent version of project files from the repo:**  
 1.) `cd` into the directory of your project  
 2.) `git pull origin master` to download the most recent project files (they will appear in the folder after you run this)  

@@ -31,7 +31,7 @@
 * Began assembling work for the research milestone
 
 10/5/20 - 10/11/20
-* Finished Research Milestone (created React currency converter project in repo, recorded and uploaded video to youtube, linked to it from the readme in the repo). The repo for my research milestone project can be found here: [https://github.com/SCCapstone/m3-gwerven](https://github.com/SCCapstone/m3-gwerven)  
+* Finished Research Milestone (created React currency converter project in repo, recorded and uploaded video to youtube, linked to it from the readme in the repo). The repo for my research milestone project can be found here: [https://github.com/SCCapstone/m3-gwerven](https://github.com/SCCapstone/m3-gwerven) and the video can be found here: 
 * Added to the team's Requirements Milestone, created the wiki page, and compiled the team's work  
 
 10/12/20 - 10/18/20

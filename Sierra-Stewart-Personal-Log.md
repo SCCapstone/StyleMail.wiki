@@ -1,3 +1,5 @@
+# October 11, 2020
+I watched the Development Methodologies lecture before I started the other assignments for this week. I completed my Research milestone, and submitted everything via Github. I attended the team meeting on Wednesday and contributed to the Requirements document.
 # October 4, 2020
 This week, I have been working on my Research milestone with the React application that is to be turned in on October 11, 2020.
 # September 26, 2020

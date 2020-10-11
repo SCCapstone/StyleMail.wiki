@@ -2,7 +2,7 @@ Defined below are the requirements for the StyleMail project. Requirements have 
 
 Proof of Concept requirements have been **bolded** below and have been added to the repo as issues with label:enhancement, milestone:Proof of Concept.  
 
-1. **Home Page**  
+# 1. **Home Page**  
 <img src="https://github.com/SCCapstone/StyleMail/blob/master/Home.jpg" height=1161 width=675/>  
 
 1.1. **Users will be able to be linked to sign into their account via a button (which will navigate to the [Sign In](https://github.com/SCCapstone/StyleMail/blob/master/login.jpg) page)**  
@@ -12,7 +12,7 @@ Proof of Concept requirements have been **bolded** below and have been added to 
 1.5. **Users will be able to view preview images of a few sample templates that could be created using StyleMail**  
 1.6. **Users will be able to read a small paragraph summary of StyleMail’s main features**  
 
-2. Sign In / Sign Up Page  
+# 2. Sign In / Sign Up Page  
 <img src="https://github.com/SCCapstone/StyleMail/blob/master/login.jpg" height=1197 width=571/>  
 
 2.1. Users can sign in  
@@ -35,7 +35,7 @@ Proof of Concept requirements have been **bolded** below and have been added to 
 2.3.1. Users will enter email address to have reset password link and instructions on resetting their password to their email account  
 2.3.2. Users will be able to click on the Create Account page if they navigated to the wrong page (which will navigate them to the [Sign Up](https://github.com/SCCapstone/StyleMail/blob/master/login.jpg) page)  
 
-3. Profile Edit Page  
+# 3. Profile Edit Page  
 <img src="https://github.com/SCCapstone/StyleMail/blob/master/profileedit.PNG" height=1188 width=645/>  
 
 3.1. Users can change/view their first and last name  
@@ -47,7 +47,7 @@ Proof of Concept requirements have been **bolded** below and have been added to 
 3.6. Users can check account activity (login dates and times, dates and times their StyleMail account sent emails and to which email addresses)  
 3.7. User can return to the [Templates List](https://github.com/SCCapstone/StyleMail/blob/master/templateslist.jpg) page  
 
-4. Privacy Policy & Terms of Use Pages  
+# 4. Privacy Policy & Terms of Use Pages  
 <img src="https://github.com/SCCapstone/StyleMail/blob/master/termsofuse.PNG" height=1182 width=254/>  
 
 4.1. Privacy Policy  
@@ -79,7 +79,7 @@ Proof of Concept requirements have been **bolded** below and have been added to 
 4.2.6. Users will be able to follow the link to the [Privacy Policy](https://github.com/SCCapstone/StyleMail/blob/master/termsofuse.PNG) page  
 4.2.7. Users will be linked to the [Contact Us](https://github.com/SCCapstone/StyleMail/blob/master/helpcontact.jpg) page for further communication  
 
-5. Help/Contact Page  
+# 5. Help/Contact Page  
 <img src="https://github.com/SCCapstone/StyleMail/blob/master/helpcontact.jpg" height=1192 width=1345/>  
 
 5.1. Users can fill out the contact form with the following information:  
@@ -103,7 +103,7 @@ Proof of Concept requirements have been **bolded** below and have been added to 
 5.7. Users will be able to navigate to the [Profile Edit](https://github.com/SCCapstone/StyleMail/blob/master/profileedit.PNG) page from this page via a navigation bar  
 5.8. Users will be able to sign out of their StyleMail account from this page using the navigation bar  
 
-6. Saved Templates Page  
+# 6. Saved Templates Page  
 <img src="https://github.com/SCCapstone/StyleMail/blob/master/savedtemplates.PNG" height=792 width=1495/>  
 
 6.1. Users will be able to jump to the [Template Customization](https://github.com/SCCapstone/StyleMail/blob/master/templatecustomization.jpg) page for any of their saved templates  
@@ -118,7 +118,7 @@ Proof of Concept requirements have been **bolded** below and have been added to 
 6.10. Users will be able to navigate to the [Profile Edit](https://github.com/SCCapstone/StyleMail/blob/master/profileedit.PNG) page from this page via a navigation bar  
 6.11. Users will be able to sign out of their StyleMail account from this page using the navigation bar  
 
-7. Template List Page  
+# 7. Template List Page  
 <img src="https://github.com/SCCapstone/StyleMail/blob/master/templateslist.jpg" height=1123 width=1183/>  
 
 7.1. Users will have the option to create a blank template  
@@ -132,7 +132,7 @@ Proof of Concept requirements have been **bolded** below and have been added to 
 7.9. Users will be able to navigate to the [Profile Edit](https://github.com/SCCapstone/StyleMail/blob/master/profileedit.PNG) page from this page via a navigation bar  
 7.10. Users will be able to sign out of their StyleMail account from this page using the navigation bar  
 
-8. Template Share Page  
+# 8. Template Share Page  
 <img src="https://github.com/SCCapstone/StyleMail/blob/master/Sharesave.PNG" height=936 width=1304/>  
 
 8.1. User will be able to send StyleMail creations through email  
@@ -146,7 +146,7 @@ Proof of Concept requirements have been **bolded** below and have been added to 
 8.7. Users will be able to navigate to the [Profile Edit](https://github.com/SCCapstone/StyleMail/blob/master/profileedit.PNG) page from this page via a navigation bar  
 8.8. Users will be able to sign out of their StyleMail account from this page using the navigation bar  
 
-9. Template Customization Page  
+# 9. Template Customization Page  
 <img src="https://github.com/SCCapstone/StyleMail/blob/master/templatecustomization.jpg" height=894 width=1242/>  
 
 9.1. Users will be able to customize their chosen template:  

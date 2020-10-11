@@ -1,4 +1,4 @@
-Defined below are the requirements for the StyleMail project. Whole numbers define an individual design from the Design Milestone. When content from the [Design Milestone](https://github.com/SCCapstone/StyleMail/wiki/Design-Milestone) is mentioned in the requirements, it is linked.  
+Defined below are the requirements for the StyleMail project. Requirements have been listed in the order we would implement them. Whole numbers define an individual design from the Design Milestone. When content from the [Design Milestone](https://github.com/SCCapstone/StyleMail/wiki/Design-Milestone) is mentioned in the requirements, it is linked.  
 
 Proof of Concept requirements have been **bolded** below and have been added to the repo as issues with label:enhancement, milestone:Proof of Concept.  
 

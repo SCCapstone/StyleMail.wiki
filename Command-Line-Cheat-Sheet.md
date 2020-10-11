@@ -22,7 +22,7 @@ To push changes to the project files in the repo:
 4.) `git push origin master` to push your commit to the remote repo  
 
 To force push changes to project files in the repo:  
-'git push -f origin master' WARNING: WILL OVERRIDE ANY CHANGES IN THE REMOTE REPO YOU HAVE NOT PULLED TO YOUR LOCAL REPO  
+`git push -f origin master` WARNING: WILL OVERRIDE ANY CHANGES IN THE REMOTE REPO YOU HAVE NOT PULLED TO YOUR LOCAL REPO  
   
 To pull the most recent version of project files from the repo:  
 1.) `cd` into the directory of your project  

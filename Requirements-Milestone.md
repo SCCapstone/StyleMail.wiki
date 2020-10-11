@@ -106,8 +106,40 @@ Proof of Concept requirements have been **bolded** below and have been added to 
 6.10. Users will be able to navigate to the [Profile Edit](https://github.com/SCCapstone/StyleMail/blob/master/profileedit.PNG) page from this page via a navigation bar  
 6.11. Users will be able to sign out of their StyleMail account from this page using the navigation bar  
 
-7.Template List Page  
+7. Template List Page  
+7.1. Users will have the option to create a blank template  
+7.2. Users will be able to search for StyleMail templates by their title via a search bar  
+7.3. Users will be able to view already generated template samples  
+7.4. Templates will be listed in a grid with their titles and an image thumbnail as a preview  
+7.5. Clicking on the thumbnail of a template will open the template in the [Template Customization](https://github.com/SCCapstone/StyleMail/blob/master/templatecustomization.jpg) page where the user will be able to customize the template before emailing, printing, or saving  
+7.6. Users will be able to navigate to the [All Templates](https://github.com/SCCapstone/StyleMail/blob/master/templateslist.jpg) menu page from this page  
+7.6. Users will be able to navigate to the [Saved Templates](https://github.com/SCCapstone/StyleMail/blob/master/savedtemplates.PNG) menu page from this page via a navigation bar  
+7.8. Users will be able to navigate to the [Contact](https://github.com/SCCapstone/StyleMail/blob/master/helpcontact.jpg) menu from this page via a navigation bar  
+7.9. Users will be able to navigate to the [Profile Edit](https://github.com/SCCapstone/StyleMail/blob/master/profileedit.PNG) page from this page via a navigation bar  
+7.10. Users will be able to sign out of their StyleMail account from this page using the navigation bar  
 
 8. Template Share Page  
+8.1. User will be able to send StyleMail creations through email  
+8.1.1. User will directly enter recipient email addresses that will be receiving the creation (separated by a delimiter such as a semicolon)  
+8.1.2. User will be notified via a pop-up notification when the email containing the StyleMail creation was sent successfully to the defined recipient(s)  
+8.2. User will be able to download StyleMail creation as a PDF file  
+8.3. User will be able to print their StyleMail creation  
+8.4. Users will be able to navigate to the [All Templates](https://github.com/SCCapstone/StyleMail/blob/master/templateslist.jpg) menu page from this page  
+8.5. Users will be able to navigate to the [Saved Templates](https://github.com/SCCapstone/StyleMail/blob/master/savedtemplates.PNG) menu page from this page via a navigation bar  
+8.6. Users will be able to navigate to the [Contact](https://github.com/SCCapstone/StyleMail/blob/master/helpcontact.jpg) menu from this page via a navigation bar  
+8.7. Users will be able to navigate to the [Profile Edit](https://github.com/SCCapstone/StyleMail/blob/master/profileedit.PNG) page from this page via a navigation bar  
+8.8. Users will be able to sign out of their StyleMail account from this page using the navigation bar  
 
 9. Template Customization Page  
+9.1. Users will be able to customize their chosen template:  
+9.1.1. Users will be able to choose a font  
+9.1.2. Users will be able to choose a background color  
+9.1.3. Users will be able to choose a font Color  
+9.1.4. Users will be able to choose an image style  
+9.2. Users will be able to save their customized template  
+9.3. Users will be able to cancel customization (and return to the Templates List page)  
+9.4. Users will be able to navigate to the All Templates menu page from this page  
+9.5. Users will be able to navigate to the Favorite Templates menu page from this page via a navigation bar  
+9.6. Users will be able to navigate to the Help menu from this page via a navigation bar  
+9.7. Users will be able to navigate to the Profile Edit page from this page via a navigation bar  
+9.8. Users will be able to sign out of their StyleMail account from this page using the navigation bar  

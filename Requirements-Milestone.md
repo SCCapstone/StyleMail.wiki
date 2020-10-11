@@ -2,13 +2,13 @@ Defined below are the requirements for the StyleMail project. Requirements have 
 
 Proof of Concept requirements have been **bolded** below and have been added to the repo as issues with label:enhancement, milestone:Proof of Concept.  
 
-1. Home Page  
-1.1. Users will be able to be linked to sign into their account via a button (which will navigate to the Sign In page)  
-1.2. Users will be able to be linked to create a new account via a button (which will navigate to the Sign Up page)  
-1.3. Users will be able to be linked to the Contact Us page  
-1.4. Users will be able to be linked to the Help page  
-1.5. Users will be able to view preview images of a few sample templates that could be created using StyleMail  
-1.6. Users will be able to read a small paragraph summary of StyleMail’s main features  
+1. **Home Page**  
+1.1. **Users will be able to be linked to sign into their account via a button (which will navigate to the Sign In page)**  
+1.2. **Users will be able to be linked to create a new account via a button (which will navigate to the Sign Up page)**  
+1.3. **Users will be able to be linked to the Contact Us page**  
+1.4. **Users will be able to be linked to the Help page**  
+1.5. **Users will be able to view preview images of a few sample templates that could be created using StyleMail**  
+1.6. **Users will be able to read a small paragraph summary of StyleMail’s main features**  
 
 2. Sign in / Sign up  
 2.1. Users can sign in  

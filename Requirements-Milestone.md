@@ -3,10 +3,10 @@ Defined below are the requirements for the StyleMail project. Requirements have 
 Proof of Concept requirements have been **bolded** below and have been added to the repo as issues with label:enhancement, milestone:Proof of Concept.  
 
 1. **Home Page**  
-1.1. **Users will be able to be linked to sign into their account via a button (which will navigate to the Sign In page)**  
-1.2. **Users will be able to be linked to create a new account via a button (which will navigate to the Sign Up page)**  
-1.3. **Users will be able to be linked to the Contact Us page**  
-1.4. **Users will be able to be linked to the Help page**  
+1.1. **Users will be able to be linked to sign into their account via a button (which will navigate to the [Sign In](https://github.com/SCCapstone/StyleMail/blob/master/login.jpg) page)**  
+1.2. **Users will be able to be linked to create a new account via a button (which will navigate to the [Sign Up](https://github.com/SCCapstone/StyleMail/blob/master/login.jpg) page)**  
+1.3. **Users will be able to be linked to the [Contact Us](https://github.com/SCCapstone/StyleMail/blob/master/helpcontact.jpg) page**  
+1.4. **Users will be able to be linked to the [Help](https://github.com/SCCapstone/StyleMail/blob/master/helpcontact.jpg) page**  
 1.5. **Users will be able to view preview images of a few sample templates that could be created using StyleMail**  
 1.6. **Users will be able to read a small paragraph summary of StyleMail’s main features**  
 
@@ -25,21 +25,21 @@ Proof of Concept requirements have been **bolded** below and have been added to 
 2.2.6. Users will enter a valid password (must be at least 6 characters in length and include one uppercase letter or one numeric character for added security)  
 2.2.7. Users can use either use their Facebook, Google, or Twitter accounts to create an account  
 2.2.8. Users must agree to StyleMail’s Terms of Use and Privacy Policy  
-2.2.8.1. Terms of Use and Privacy Policy pages will be linked  
-2.2.9. Users can use the sign in link (which will navigate them to the Sign In page) if they navigated to the wrong page.
+2.2.8.1. [Terms of Use](https://github.com/SCCapstone/StyleMail/blob/master/termsofuse.PNG) and [Privacy Policy](https://github.com/SCCapstone/StyleMail/blob/master/termsofuse.PNG) pages will be linked  
+2.2.9. Users can use the sign in link (which will navigate them to the [Sign In](https://github.com/SCCapstone/StyleMail/blob/master/login.jpg) page) if they navigated to the wrong page.  
 2.3. Users can reset their password (if they signed up with a non Gmail/Facebook/Twitter account-these accounts would require the user to change their password with those respective services, not through StyleMail)  
 2.3.1. Users will enter email address to have reset password link and instructions on resetting their password to their email account  
-2.3.2. Users will be able to click on the Create Account page if they navigated to the wrong page (which will navigate them to the Sign Up page)  
+2.3.2. Users will be able to click on the Create Account page if they navigated to the wrong page (which will navigate them to the [Sign Up](https://github.com/SCCapstone/StyleMail/blob/master/login.jpg) page)  
 
-3. Profile Page
-3.1. Users can change/view their first and last name
-3.2. Users can change/view their email (if they signed up with a non Gmail/Facebook/Twitter account)
-3.2.1. Users can add additional emails to their account to send mail from (to separate between work and personal accounts)
-3.3. Users can change/view phone number
-3.4. Users can change/view country (maybe)
-3.5. Users can change/view profile picture
-3.6. Users can check account activity (login dates and times, dates and times their StyleMail account sent emails and to which email addresses)
-3.7. User can return to the Templates List page
+3. Profile Page  
+3.1. Users can change/view their first and last name  
+3.2. Users can change/view their email (if they signed up with a non Gmail/Facebook/Twitter account)  
+3.2.1. Users can add additional emails to their account to send mail from (to separate between work and personal accounts)  
+3.3. Users can change/view phone number  
+3.4. Users can change/view country  
+3.5. Users can change/view profile picture  
+3.6. Users can check account activity (login dates and times, dates and times their StyleMail account sent emails and to which email addresses)  
+3.7. User can return to the [Templates List](https://github.com/SCCapstone/StyleMail/blob/master/templateslist.jpg) page  
 
 4. Privacy Policy / ToU  
 4.1. Privacy Policy  
@@ -55,7 +55,7 @@ Proof of Concept requirements have been **bolded** below and have been added to 
 4.1.3.3. User may block cookies  
 4.1.4. Users can view any added changes to privacy policy statement  
 4.1.5. Users will view the consent and acceptance of privacy policy statement  
-4.1.6. Users will be able to click on the Contact Us page link for further communication  
+4.1.6. Users will be able to click on the [Contact Us](https://github.com/SCCapstone/StyleMail/blob/master/helpcontact.jpg) page link for further communication  
 4.2. Terms of Use  
 4.2.1. Users will be able to view the Terms condition  
 4.2.1.1. Signing up for StyleMail entails agreeing to the Terms  
@@ -68,8 +68,8 @@ Proof of Concept requirements have been **bolded** below and have been added to 
 4.2.4.1. StyleMail is not responsible for any losses/stolen account information  
 4.2.5. Users will be able to view terms relating to account disputes  
 4.2.5.1. Users’ may be subject to their account suspended in the case of a dispute  
-4.2.6. Users will be able to follow the link to the Privacy Policy page  
-4.2.7. Users will be linked to the Contact Us page for further communication  
+4.2.6. Users will be able to follow the link to the [Privacy Policy](https://github.com/SCCapstone/StyleMail/blob/master/termsofuse.PNG) page  
+4.2.7. Users will be linked to the [Contact Us](https://github.com/SCCapstone/StyleMail/blob/master/helpcontact.jpg) page for further communication  
 
 5. Contact Form  
 5.1. Users can fill out the contact form with the following information:  
@@ -87,23 +87,23 @@ Proof of Concept requirements have been **bolded** below and have been added to 
 5.3.1. StyleMail’s Phone Number will be listed  
 5.3.2. StyleMail’s address for mailing/funding will be listed  
 5.3.3. StyleMail’s email address will be listed  
-5.4. Users will be able to access the All templates menu from this page  
-5.5. Users will be able to access the Favorite templates menu page from this page  
-5.6. Users will be able to access the Help menu from this page  
-5.7. Users will be able to access the Profile menu from this page  
-5.8. Users will be able to sign out of their StyleMail account from this page  
+5.4. Users will be able to navigate to the [All Templates](https://github.com/SCCapstone/StyleMail/blob/master/templateslist.jpg) menu page from this page  
+5.5. Users will be able to navigate to the [Saved Templates](https://github.com/SCCapstone/StyleMail/blob/master/savedtemplates.PNG) menu page from this page via a navigation bar  
+5.6. Users will be able to navigate to the [Contact](https://github.com/SCCapstone/StyleMail/blob/master/helpcontact.jpg) menu from this page via a navigation bar  
+5.7. Users will be able to navigate to the [Profile Edit](https://github.com/SCCapstone/StyleMail/blob/master/profileedit.PNG) page from this page via a navigation bar  
+5.8. Users will be able to sign out of their StyleMail account from this page using the navigation bar  
 
 6. Saved Templates Page  
-6.1. Users will be able to jump to the edit template page from the saved templates page for any of their saved templates  
+6.1. Users will be able to jump to the [Template Customization](https://github.com/SCCapstone/StyleMail/blob/master/templatecustomization.jpg) page for any of their saved templates  
 6.2. Users will be able to delete saved templates directly from the saved templates page  
 6.3. Users will be able to search for a saved template by its title using a search bar  
 6.4. Users will be able to sort saved templates by the date they were saved to the user’s account  
 6.5. Users will be able to see the title of each saved template and the date it was saved  
-6.6. Users will be able to navigate to the Activity section of the Profile Edit page to see a log of which templates were sent by date and time  
-6.7. Users will be able to navigate to the All Templates menu page from this page  
-6.8. Users will be able to navigate to the Favorite Templates menu page from this page via a navigation bar  
-6.9. Users will be able to navigate to the Help menu from this page via a navigation bar  
-6.10. Users will be able to navigate to the Profile Edit page from this page via a navigation bar  
+6.6. Users will be able to navigate to the Activity section of the [Profile Edit](https://github.com/SCCapstone/StyleMail/blob/master/profileedit.PNG) page to see a log of which templates were sent by date and time  
+6.7. Users will be able to navigate to the [All Templates](https://github.com/SCCapstone/StyleMail/blob/master/templateslist.jpg) menu page from this page  
+6.8. Users will be able to navigate to the [Saved Templates](https://github.com/SCCapstone/StyleMail/blob/master/savedtemplates.PNG) menu page from this page via a navigation bar  
+6.9. Users will be able to navigate to the [Contact](https://github.com/SCCapstone/StyleMail/blob/master/helpcontact.jpg) menu from this page via a navigation bar  
+6.10. Users will be able to navigate to the [Profile Edit](https://github.com/SCCapstone/StyleMail/blob/master/profileedit.PNG) page from this page via a navigation bar  
 6.11. Users will be able to sign out of their StyleMail account from this page using the navigation bar  
 
 7.Template List Page  

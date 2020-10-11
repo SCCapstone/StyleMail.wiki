@@ -132,14 +132,15 @@ Proof of Concept requirements have been **bolded** below and have been added to 
 
 9. Template Customization Page  
 9.1. Users will be able to customize their chosen template:  
-9.1.1. Users will be able to choose a font  
-9.1.2. Users will be able to choose a background color  
-9.1.3. Users will be able to choose a font Color  
-9.1.4. Users will be able to choose an image style  
-9.2. Users will be able to save their customized template  
-9.3. Users will be able to cancel customization (and return to the Templates List page)  
-9.4. Users will be able to navigate to the All Templates menu page from this page  
-9.5. Users will be able to navigate to the Favorite Templates menu page from this page via a navigation bar  
-9.6. Users will be able to navigate to the Help menu from this page via a navigation bar  
-9.7. Users will be able to navigate to the Profile Edit page from this page via a navigation bar  
+9.1.1. Users will be able to choose a font for the text on their creation  
+9.1.2. Users will be able to choose a background color for their creation  
+9.1.3. Users will be able to choose a font color for the text on their creation  
+9.1.4. Users will be able to choose an image style for their creation  
+9.1.5. Users will be able to input the text they would like to appear on their creation in a text area  
+9.2. Users will be able to choose to save their customized template (which will navigate them to the [Template Share](https://github.com/SCCapstone/StyleMail/blob/master/Sharesave.PNG) Page)  
+9.3. Users will be able to cancel customization (and return to the [Templates List](https://github.com/SCCapstone/StyleMail/blob/master/templateslist.jpg) page)  
+9.4. Users will be able to navigate to the [All Templates](https://github.com/SCCapstone/StyleMail/blob/master/templateslist.jpg) menu page from this page  
+9.5. Users will be able to navigate to the [Saved Templates](https://github.com/SCCapstone/StyleMail/blob/master/savedtemplates.PNG) menu page from this page via a navigation bar  
+9.6. Users will be able to navigate to the [Contact](https://github.com/SCCapstone/StyleMail/blob/master/helpcontact.jpg) menu from this page via a navigation bar  
+9.7. Users will be able to navigate to the [Profile Edit](https://github.com/SCCapstone/StyleMail/blob/master/profileedit.PNG) page from this page via a navigation bar  
 9.8. Users will be able to sign out of their StyleMail account from this page using the navigation bar  

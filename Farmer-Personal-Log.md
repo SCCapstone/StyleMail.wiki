@@ -23,3 +23,8 @@
 ## October 4th
 * Continued work on React and js.
 * Continued work on milestone 3.
+
+## October 11th
+* Finished Research Milestone project. I created a small todo list app using React and Node. Here is the link to the project's repo: https://github.com/SCCapstone/m3-alecfarmer along with the link to the video demo: https://youtu.be/Gghzkm1USdo
+* Attended group meeting over zoom.
+* Worked with the group to list out requirements for our app.

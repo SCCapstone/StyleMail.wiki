@@ -2,6 +2,11 @@ Defined below are the requirements for the StyleMail project. Requirements have 
 
 Proof of Concept requirements have been **bolded** below and have been added to the repo as issues with label:enhancement, milestone:Proof of Concept.  
 
+# 0. **Housekeeping**  
+0.1. **Deploy app to Google Cloud Platform**  
+0.2. **Incorporate Bootstrap into the user interface of the web application**  
+0.3. **Implement Firebase as the backend of the web application**  
+
 # 1. **Home Page**  
 <img src="https://github.com/SCCapstone/StyleMail/blob/master/Home.jpg" height=1161 width=675/>  
 
@@ -12,28 +17,28 @@ Proof of Concept requirements have been **bolded** below and have been added to 
 1.5. **Users will be able to view preview images of a few sample templates that could be created using StyleMail**  
 1.6. **Users will be able to read a small paragraph summary of StyleMail’s main features**  
 
-# 2. Sign In / Sign Up Page  
+# 2. **Sign In / Sign Up Page**  
 <img src="https://github.com/SCCapstone/StyleMail/blob/master/login.jpg" height=1197 width=571/>  
 
-2.1. Users can sign in (their credentials will be verified with those in the Firebase database)  
-2.1.1. Users will sign in with an email address from first creating account  
-2.1.2. Users will sign in with password from first creating account  
-2.1.3. Users will also have the option to sign in with their Google, Facebook, or Twitter account  
-2.1.4. Users will have an option to create an account (which will navigate to the Sign Up page) or click on the forgot password link (which will send the user an email containing a link to reset their password)  
-2.2. Users can create an account (their information will be stored as a new user in the firebase database)  
-2.2.1. Users will enter their first name  
-2.2.2. Users will enter their last name  
-2.2.3. Users will enter a valid email address (will be checked for validity)  
-2.2.4. Users will enter a valid phone number (will be checked for validity)  
-2.2.5. Users will enter a birth date (only users 13 years or above will be allowed to create an account)  
-2.2.6. Users will enter a valid password (must be at least 6 characters in length and include one uppercase letter or one numeric character for added security)  
-2.2.7. Users can use either use their Facebook, Google, or Twitter accounts to create an account  
-2.2.8. Users must agree to StyleMail’s Terms of Use and Privacy Policy  
-2.2.8.1. [Terms of Use](https://github.com/SCCapstone/StyleMail/blob/master/termsofuse.PNG) and [Privacy Policy](https://github.com/SCCapstone/StyleMail/blob/master/termsofuse.PNG) pages will be linked  
-2.2.9. Users can use the sign in link (which will navigate them to the [Sign In](https://github.com/SCCapstone/StyleMail/blob/master/login.jpg) page) if they navigated to the wrong page.  
-2.3. Users can reset their password (if they signed up with a non Gmail/Facebook/Twitter account-these accounts would require the user to change their password with those respective services, not through StyleMail; Firebase will send a password recovery email)  
-2.3.1. Users will enter email address to have reset password link and instructions on resetting their password to their email account  
-2.3.2. Users will be able to click on the Create Account page if they navigated to the wrong page (which will navigate them to the [Sign Up](https://github.com/SCCapstone/StyleMail/blob/master/login.jpg) page)  
+2.1. **Users can sign in (their credentials will be verified with those in the Firebase database)**  
+2.1.1. **Users will sign in with an email address from first creating account**  
+2.1.2. **Users will sign in with password from first creating account**  
+2.1.3. **Users will also have the option to sign in with their Google, Facebook, or Twitter account**  
+**2.1.4. Users will have an option to create an account (which will navigate to the Sign Up page) or click on the forgot password link (which will send the user an email containing a link to reset their password)**  
+2.2. **Users can create an account (their information will be stored as a new user in the firebase database)**  
+2.2.1. **Users will enter their first name**  
+2.2.2. **Users will enter their last name**  
+2.2.3. **Users will enter a valid email address (will be checked for validity)**  
+2.2.4. **Users will enter a valid phone number (will be checked for validity)**  
+2.2.5. **Users will enter a birth date (only users 13 years or above will be allowed to create an account)**  
+2.2.6. **Users will enter a valid password (must be at least 6 characters in length and include one uppercase letter or one numeric character for added security)**  
+2.2.7. **Users can use either use their Facebook, Google, or Twitter accounts to create an account**  
+2.2.8. **Users must agree to StyleMail’s Terms of Use and Privacy Policy**  
+2.2.8.1. **[Terms of Use](https://github.com/SCCapstone/StyleMail/blob/master/termsofuse.PNG) and [Privacy Policy](https://github.com/SCCapstone/StyleMail/blob/master/termsofuse.PNG) pages will be linked**  
+2.2.9. **Users can use the sign in link (which will navigate them to the [Sign In](https://github.com/SCCapstone/StyleMail/blob/master/login.jpg) page) if they navigated to the wrong page.**  
+2.3. **Users can reset their password (if they signed up with a non Gmail/Facebook/Twitter account-these accounts would require the user to change their password with those respective services, not through StyleMail; Firebase will send a password recovery email)**  
+2.3.1. **Users will enter email address to have reset password link and instructions on resetting their password to their email account**  
+2.3.2. **Users will be able to click on the Create Account page if they navigated to the wrong page (which will navigate them to the [Sign Up](https://github.com/SCCapstone/StyleMail/blob/master/login.jpg) page)**  
 
 # 3. Profile Edit Page  
 <img src="https://github.com/SCCapstone/StyleMail/blob/master/profileedit.PNG" height=1188 width=645/>  

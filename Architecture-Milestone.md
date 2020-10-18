@@ -21,37 +21,46 @@ We do not plan on using REST API.
 
 **4. The Views of your app. Typically a webpage includes multiple views. For example, this webpage has a Header, Menu, and Content views (at least).**  
 ### Home Page  
-<img id="home" src="https://github.com/SCCapstone/StyleMail/blob/master/home.png" height=512 width=398/>  
+<img src="https://github.com/SCCapstone/StyleMail/blob/master/home.png" height=398 width=512/>  
 
 ### Sign In Page  
-<img id="home" src="https://github.com/SCCapstone/StyleMail/blob/master/login.jpg" height=1197 width=571/>  
+<img src="https://github.com/SCCapstone/StyleMail/blob/master/login.png" height=375 width=512/>  
 
 ### Sign Up Page  
-<img id="home" src="https://github.com/SCCapstone/StyleMail/blob/master/login.jpg" height=1197 width=571/>  
+<img src="https://github.com/SCCapstone/StyleMail/blob/master/signup.png" height=439 width=512/>  
 
 ### Reset Password Page  
-<img id="home" src="https://github.com/SCCapstone/StyleMail/blob/master/login.jpg" height=1197 width=571/>  
+<img src="https://github.com/SCCapstone/StyleMail/blob/master/resetpw.png" height=361 width=512/>  
 
 ### Saved Templates Page  
-<img id="home" src="https://github.com/SCCapstone/StyleMail/blob/master/login.jpg" height=1197 width=571/>  
+<img src="https://github.com/SCCapstone/StyleMail/blob/master/savedtemplates.png" height=300 width=512/>  
 
-### Profile Edit Page  
-<img id="home" src="https://github.com/SCCapstone/StyleMail/blob/master/login.jpg" height=1197 width=571/>  
+### Profile Edit Page 1  
+<img src="https://github.com/SCCapstone/StyleMail/blob/master/profile1.png" height=246 width=512/>  
+
+### Profile Edit Page 2  
+<img src="https://github.com/SCCapstone/StyleMail/blob/master/profile2.png" height=244 width=512/>  
+
+### Profile Edit Page 3  
+<img src="https://github.com/SCCapstone/StyleMail/blob/master/profile3.png" height=281 width=512/>  
+
+### Profile Edit Page 4  
+<img src="https://github.com/SCCapstone/StyleMail/blob/master/profile4.png" height=253 width=512/>  
 
 ### Template Customization Page  
-<img id="home" src="https://github.com/SCCapstone/StyleMail/blob/master/login.jpg" height=1197 width=571/>  
+<img src="https://github.com/SCCapstone/StyleMail/blob/master/edittemplate.png" height=405 width=512/>  
 
 ### Contact Page  
-<img id="home" src="https://github.com/SCCapstone/StyleMail/blob/master/login.jpg" height=1197 width=571/>  
+<img src="https://github.com/SCCapstone/StyleMail/blob/master/contact.png" height=433 width=512/>  
 
 ### Terms of Use/Privacy Policy Page  
-<img id="home" src="https://github.com/SCCapstone/StyleMail/blob/master/login.jpg" height=1197 width=571/>  
+<img src="https://github.com/SCCapstone/StyleMail/blob/master/toupp.png" height=512 width=232/>  
 
 ### Templates List Page  
-<img id="home" src="https://github.com/SCCapstone/StyleMail/blob/master/login.jpg" height=1197 width=571/>  
+<img src="https://github.com/SCCapstone/StyleMail/blob/master/alltemplates.png" height=454 width=512/>  
 
 ### Template Share/Save Page  
-<img id="home" src="https://github.com/SCCapstone/StyleMail/blob/master/login.jpg" height=1197 width=571/>  
+<img src="https://github.com/SCCapstone/StyleMail/blob/master/sharesave.png" height=366 width=512/>  
 
 **5. The Database schema: set of tables/documents with list of attributes and their types. Describe each table and attribute in English.**  
 Profile -- How we define our users  

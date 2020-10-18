@@ -20,27 +20,38 @@ Our team plans to create a mixture with a SPA being the main functionality of th
 We do not plan on using REST API. 
 
 **4. The Views of your app. Typically a webpage includes multiple views. For example, this webpage has a Header, Menu, and Content views (at least).**  
-Landing Page  
+### Home Page  
+<img id="home" src="https://github.com/SCCapstone/StyleMail/blob/master/home.png" height=512 width=398/>  
 
-Sign In Page  
+### Sign In Page  
+<img id="home" src="https://github.com/SCCapstone/StyleMail/blob/master/login.jpg" height=1197 width=571/>  
 
-Sign Up Page  
+### Sign Up Page  
+<img id="home" src="https://github.com/SCCapstone/StyleMail/blob/master/login.jpg" height=1197 width=571/>  
 
-Reset Password Page  
+### Reset Password Page  
+<img id="home" src="https://github.com/SCCapstone/StyleMail/blob/master/login.jpg" height=1197 width=571/>  
 
-Saved Templates Page  
+### Saved Templates Page  
+<img id="home" src="https://github.com/SCCapstone/StyleMail/blob/master/login.jpg" height=1197 width=571/>  
 
-Profile Edit Page  
+### Profile Edit Page  
+<img id="home" src="https://github.com/SCCapstone/StyleMail/blob/master/login.jpg" height=1197 width=571/>  
 
-Template Customization Page  
+### Template Customization Page  
+<img id="home" src="https://github.com/SCCapstone/StyleMail/blob/master/login.jpg" height=1197 width=571/>  
 
-Contact Page  
+### Contact Page  
+<img id="home" src="https://github.com/SCCapstone/StyleMail/blob/master/login.jpg" height=1197 width=571/>  
 
-Terms of Use/Privacy Policy Page  
+### Terms of Use/Privacy Policy Page  
+<img id="home" src="https://github.com/SCCapstone/StyleMail/blob/master/login.jpg" height=1197 width=571/>  
 
-Templates List Page  
+### Templates List Page  
+<img id="home" src="https://github.com/SCCapstone/StyleMail/blob/master/login.jpg" height=1197 width=571/>  
 
-Template Share/Save Page  
+### Template Share/Save Page  
+<img id="home" src="https://github.com/SCCapstone/StyleMail/blob/master/login.jpg" height=1197 width=571/>  
 
 **5. The Database schema: set of tables/documents with list of attributes and their types. Describe each table and attribute in English.**  
 Profile -- How we define our users  

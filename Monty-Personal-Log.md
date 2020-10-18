@@ -1,5 +1,5 @@
 **October 18th, 2020**
-Watched the Design Processes and Architecture Milestone lectures. Created the Architecture Google Doc to collaborate and work together as a team for the milestone. Attended group meeting.
+Watched the Design Processes and Architecture Milestone lectures. Created the Architecture Google Doc to collaborate and work together as a team for the milestone. Attended group meeting. Worked on database schema, queries, URL landings of the Architecture Milestone.
 
 **October 11th, 2020**
 Watched the Development Methodologies lecture. Continued working through React JS tutorials and researched concepts interested in incorporating within my Research milestone. Completed and uploaded my Research milestone. Attended/participated with team meeting over zoom. Contributed and worked on listing requirements for the Requirements milestone. I worked on all listed pages within the Requirements milestone. Personal Repo: https://github.com/SCCapstone/m3-oliviaamontyy.git

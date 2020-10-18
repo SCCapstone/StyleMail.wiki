@@ -3,18 +3,18 @@ Our team plans to create a mixture with a SPA being the main functionality of th
 
 **2. List of URLs you will implement. Explain any search arguments in English. Link (actual hyperlink) each URL to the page it shows in your Detailed Design milestone.**   
 [https://stylemail.app/home](https://github.com/SCCapstone/StyleMail/blob/master/Home.jpg)  
-https://stylemail.app/contact  
-https://stylemail.app/  
-https://stylemail.app/signin  
-https://stylemail.app/create  
-https://stylemail.app/reset  
-https://stylemail.app/profile  
-https://stylemail.app/privacy  
-https://stylemail.app/conditions  
-https://stylemail.app/templates  
-https://stylemail.app/savedtemplates  
-https://stylemail.app/customize  
-https://stylemail.app/share  
+[https://stylemail.app/contact](https://www.figma.com/file/oqx54dGaVBhJMPM2KMDYtE/About-Help-Contact-Page)  
+[https://stylemail.app/]()  
+[https://stylemail.app/signin](https://github.com/SCCapstone/StyleMail/blob/master/login.jpg)  
+[https://stylemail.app/create]()  
+[https://stylemail.app/reset]()  
+[https://stylemail.app/profile]()  
+[https://stylemail.app/privacy]()  
+[https://stylemail.app/conditions]()  
+[https://stylemail.app/templates]()  
+[https://stylemail.app/savedtemplates]()  
+[https://stylemail.app/customize]()  
+[https://stylemail.app/share]()  
 
 **3. If implementing a REST API, document it. List all methods, parameters, and give an English description of what they do.**  
 We do not plan on using REST API. 

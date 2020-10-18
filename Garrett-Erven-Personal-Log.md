@@ -38,8 +38,23 @@
 * Added to the team's Architecture Milestone, created the wiki page, and compiled the team's work  
 * Organized talking points for next Zoom meeting about the upcoming Source Control Milestone  
 
-10/19/20 - 10/25/20
+10/19/20 - 10/25/20  
 * 
 
-10/26/20 - 11/1/20
+10/26/20 - 11/1/20  
 * 
+
+11/2/20 - 11/8/20  
+*
+
+11/9/20 - 11/15/20  
+*
+
+11/16/20 - 11/22/20  
+*
+
+11/23/20 - 11/29/20  
+*
+
+11/30/20 - 12/6/20  
+*

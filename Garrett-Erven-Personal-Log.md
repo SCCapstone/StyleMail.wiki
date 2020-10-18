@@ -35,7 +35,8 @@
 * Added to the team's Requirements Milestone, created the wiki page, and compiled the team's work  
 
 10/12/20 - 10/18/20
-* 
+* Added to the team's Architecture Milestone, created the wiki page, and compiled the team's work  
+* Organized talking points for next Zoom meeting about the upcoming Source Control Milestone  
 
 10/19/20 - 10/25/20
 * 

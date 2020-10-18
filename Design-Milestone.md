@@ -5,13 +5,13 @@ All designs were created in the wireframing and design tool [Figma](https://www.
 <img src="https://github.com/SCCapstone/StyleMail/blob/master/Color%20Palette.jpg" height=370 width=500/>
 
 # Home/Landing Page
-<img id="home" src="https://github.com/SCCapstone/StyleMail/blob/master/Home.jpg" height=1161 width=675/>  
+<img src="https://github.com/SCCapstone/StyleMail/blob/master/Home.jpg" height=1161 width=675/>  
 
 **Mockup:** [https://www.figma.com/file/mDhx9mOmfjJ9rrlQ56Ezwr/Home-Landing-Page](https://www.figma.com/file/mDhx9mOmfjJ9rrlQ56Ezwr/Home-Landing-Page)  
 **Description:** This is the first page that a client will see when they download the mobile application. There is a brief description of the application which includes a link to the website and web application that the client can click on to take them out of the application. It also includes examples of what could be created in StyleMail. From here, the user has two options that they can choose. If they choose the "Sign In" button, it will take you the Sign In page of the application. If they choose the "Create Account" button, it will then take them to the Create an Account page of the application. Finally, there are two hyperlinks at the bottom of the page, "Contact Us" and "Help". Both of these hyperlinks will take you outside of the application to external links.
 
 # Sign Up/Sign In Page
-<img src="https://github.com/SCCapstone/StyleMail/blob/master/login.jpg" height=1197 width=571/>  
+<img id="home" src="https://github.com/SCCapstone/StyleMail/blob/master/login.jpg" height=1197 width=571/>  
 
 **Mockup:** [https://www.figma.com/file/T497M5aEHeQKR0It7XvsuP/Sign-Up-Sign-In-Page](https://www.figma.com/file/T497M5aEHeQKR0It7XvsuP/Sign-Up-Sign-In-Page)  
 **Description:** From the Home page, you will be asked to sign into your account. From here, if you are a returning client, then you can enter your email address and password from when you created your account. If the client used his/her social media to sign up, then they can sign in with Facebook, Google, or Twitter. If the user has not yet made an account, then they can click on the link to “Get Started” and create an account. The other option is for a returning user to click on the link to the “Forgot Password” page if the user needs their login information send back to them to reset their password. On the “Get Started” page, the user will enter their name, email address, and password. Then they will agree to the terms, linked for the user to read the terms and the privacy policy. Users also have the option to sign up with Facebook, Google, and Twitter. If a user accidentally clicked on this link when they already have a password, then they can use the “Sign In” link at the bottom of the page.  

@@ -5,7 +5,7 @@ All designs were created in the wireframing and design tool [Figma](https://www.
 <img src="https://github.com/SCCapstone/StyleMail/blob/master/Color%20Palette.jpg" height=370 width=500/>
 
 # Home/Landing Page
-<img src="https://github.com/SCCapstone/StyleMail/blob/master/Home.jpg" height=1161 width=675/>  
+<img id="home" src="https://github.com/SCCapstone/StyleMail/blob/master/Home.jpg" height=1161 width=675/>  
 
 **Mockup:** [https://www.figma.com/file/mDhx9mOmfjJ9rrlQ56Ezwr/Home-Landing-Page](https://www.figma.com/file/mDhx9mOmfjJ9rrlQ56Ezwr/Home-Landing-Page)  
 **Description:** This is the first page that a client will see when they download the mobile application. There is a brief description of the application which includes a link to the website and web application that the client can click on to take them out of the application. It also includes examples of what could be created in StyleMail. From here, the user has two options that they can choose. If they choose the "Sign In" button, it will take you the Sign In page of the application. If they choose the "Create Account" button, it will then take them to the Create an Account page of the application. Finally, there are two hyperlinks at the bottom of the page, "Contact Us" and "Help". Both of these hyperlinks will take you outside of the application to external links.

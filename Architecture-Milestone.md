@@ -2,7 +2,7 @@
 Our team plans to create a mixture with a SPA being the main functionality of the web app and a few separate web pages not part of the SPA. The user would enter the SPA after clicking the sign-in button. The home page, terms of use/privacy policy page, (list the other stand-alone webpages that aren’t part of the SPA) would be traditional web pages separate from the SPA because they do not utilize the functionality of the SPA. (I will add more and be more specific)  
 
 **2. List of URLs you will implement. Explain any search arguments in English. Link (actual hyperlink) each URL to the page it shows in your Detailed Design milestone.**  
-https://stylemail.app/home  
+[https://stylemail.app/home  ](https://github.com/SCCapstone/StyleMail/wiki/Design-Milestone#home)
 https://stylemail.app/contact  
 https://stylemail.app/  
 https://stylemail.app/signin  

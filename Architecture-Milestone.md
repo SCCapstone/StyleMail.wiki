@@ -17,7 +17,7 @@ Our team plans to create a mixture with a SPA being the main functionality of th
 [https://stylemail.app/share]()  
 
 **3. If implementing a REST API, document it. List all methods, parameters, and give an English description of what they do.**  
-We do not plan on using REST API. 
+We do not plan on using REST API because we are using the Firebase Web SDK.  
 
 **4. The Views of your app. Typically a webpage includes multiple views. For example, this webpage has a Header, Menu, and Content views (at least).**  
 ### Home Page  

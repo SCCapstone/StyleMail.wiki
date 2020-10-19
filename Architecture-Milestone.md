@@ -99,10 +99,10 @@ Unique id: int  -- same as profile id to identify user with their saved template
 Emails: string -- saved email addresses profile used when sending creations  
 
 **6. List of common queries you expect will be needed. Do any of them need to join tables?**  
-Show user information  
-Show user saved templates - this will join profile and saved templates  
-Show all available templates  
-Count how many templates are saved for a user - this will join profile and saved templates  
-Count how many templates there are in all  
-Count how many profiles StyleMail has in all  
-Show all emails that profile has sent StyleMail creations to -- join profile and saved emails  
+a. Show user information  
+b. Show user saved templates - this will join profile and saved templates  
+c. Show all available templates  
+d. Count how many templates are saved for a user - this will join profile and saved templates  
+e. Count how many templates there are in all  
+f. Count how many profiles StyleMail has in all  
+g. Show all emails that profile has sent StyleMail creations to -- join profile and saved emails  

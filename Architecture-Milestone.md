@@ -17,7 +17,19 @@ Our team plans to create a mixture with a SPA being the main functionality of th
 [https://stylemail.app/share]()  
 
 # 3. If implementing a REST API, document it. List all methods, parameters, and give an English description of what they do.  
-We do not plan on using a REST API because we are using the [Firebase Web SDK](https://firebase.google.com/products/realtime-database).  
+We do not plan on using a REST API because we plan to import and use the [Firebase Web SDK](https://firebase.google.com/products/realtime-database) to use a Firebase Realtime Database within our web application.  
+
+However, if we were to decide later on to make and use a REST API, here is what our API methods and parameters would look like:  
+https://data.stylemail.app/api/v1/users - Get all user data (GET)  
+https://data.stylemail.app/api/v1/users/{userid} - Get a specific user's data (GET)  
+https://data.stylemail.app/api/v1/create - Create a new record in database (POST)  
+https://data.stylemail.app/api/v1/users/update/{userid} - Update a specific user's data (PUT)  
+https://data.stylemail.app/api/v1/users/delete/{userid} - Delete a specific user's data (DELETE)  
+https://data.stylemail.app/api/v1/templates - Get all templates  
+https://data.stylemail.app/api/v1/templates/{templateid} - Get a specific template  
+https://data.stylemail.app/api/v1/create - Create a new record in database (POST)  
+https://data.stylemail.app/api/v1/templates/update/{templateid} - Update a specific template (PUT)  
+https://data.stylemail.app/api/v1/templates/delete/{templateid} - Delete a specific template (DELETE)  
 
 # 4. The Views of your app. Typically a webpage includes multiple views. For example, this webpage has a Header, Menu, and Content views (at least).  
 ## Home Page  

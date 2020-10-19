@@ -2,7 +2,7 @@
 The StyleMail web application will be a mixture with a SPA being the main functionality of the web app and a few separate stand-alone web pages not part of the SPA. The entry point for the SPA would be the sign-in button on the home page. After clicking the home button, the user would be taken to the web application, starting with the sign-in page. The home page, terms of use page, privacy policy page, and contact page would be traditional stand-alone web pages separate from the SPA because they do not utilize the functionality of the SPA and are for the most part purely informational, static pages with little to no interactivity (typically buttons that serve as links). The remainder of the pages (sign in, create an account, reset password, edit profile, all templates list, saved templates list, customize template, share template) are associated with a particular user so it is necessary for them to be part of the SPA which is only accessible after logging in.  
 
 # 2. List of URLs you will implement. Explain any search arguments in English. Link (actual hyperlink) each URL to the page it shows in your Detailed Design milestone.   
-We have acquired the domain 'stylemail.app' from Google Domains.  
+We have acquired the domain 'stylemail.app' from [Google Domains](https://domains.google/).  
 [https://stylemail.app/home](https://github.com/SCCapstone/StyleMail/blob/master/Home.jpg)  
 [https://stylemail.app/contact](https://www.figma.com/file/oqx54dGaVBhJMPM2KMDYtE/About-Help-Contact-Page)  
 [https://stylemail.app/](https://github.com/SCCapstone/StyleMail/blob/master/Home.jpg) (Routes to the home page)  

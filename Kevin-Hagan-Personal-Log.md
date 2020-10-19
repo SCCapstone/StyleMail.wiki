@@ -1,8 +1,8 @@
 # October 18th, 2020
-# Watched Architecture and Web Application Development Lectures
-# Met with the team about Architecture milestone 
-# Continued learning web Development 
-# Contributed to architecture milestone google doc 
+1. Watched Architecture and Web Application Development Lectures
+2. Met with the team about Architecture milestone 
+3. Continued learning web Development 
+4. Contributed to architecture milestone google doc 
 
 # October 10th, 2020
 1. Continued learning React and started learning firebase, 

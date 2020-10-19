@@ -1,23 +1,24 @@
 # 1. Is it a SPA or traditional? or a mix? Explain.  
-Our team plans to create a mixture with a SPA being the main functionality of the web app and a few separate web pages not part of the SPA. The user would enter the SPA after clicking the sign-in button. The home page, terms of use/privacy policy page, (list the other stand-alone webpages that aren’t part of the SPA) would be traditional web pages separate from the SPA because they do not utilize the functionality of the SPA.  
+The StyleMail web application will be a mixture with a SPA being the main functionality of the web app and a few separate stand-alone web pages not part of the SPA. The entry point for the SPA would be the sign-in button on the home page. After clicking the home button, the user would be taken to the web application, starting with the sign-in page. The home page, terms of use page, privacy policy page, and contact page would be traditional stand-alone web pages separate from the SPA because they do not utilize the functionality of the SPA and are for the most part purely informational, static pages with little to no interactivity (typically buttons that serve as links). The remainder of the pages (sign in, create an account, reset password, edit profile, all templates list, saved templates list, customize template, share template) are associated with a particular user so it is necessary for them to be part of the SPA which is only accessible after logging in.  
 
 # 2. List of URLs you will implement. Explain any search arguments in English. Link (actual hyperlink) each URL to the page it shows in your Detailed Design milestone.   
+We have acquired the domain 'stylemail.app' from Google Domains.  
 [https://stylemail.app/home](https://github.com/SCCapstone/StyleMail/blob/master/Home.jpg)  
 [https://stylemail.app/contact](https://www.figma.com/file/oqx54dGaVBhJMPM2KMDYtE/About-Help-Contact-Page)  
-[https://stylemail.app/]()  
+[https://stylemail.app/](https://github.com/SCCapstone/StyleMail/blob/master/Home.jpg) (Routes to the home page)  
 [https://stylemail.app/signin](https://github.com/SCCapstone/StyleMail/blob/master/login.jpg)  
-[https://stylemail.app/create]()  
-[https://stylemail.app/reset]()  
-[https://stylemail.app/profile]()  
-[https://stylemail.app/privacy]()  
-[https://stylemail.app/conditions]()  
-[https://stylemail.app/templates]()  
-[https://stylemail.app/savedtemplates]()  
-[https://stylemail.app/customize]()  
-[https://stylemail.app/share]()  
+[https://stylemail.app/create](https://github.com/SCCapstone/StyleMail/blob/master/signup.png)  
+[https://stylemail.app/reset](https://github.com/SCCapstone/StyleMail/blob/master/resetpw.png)  
+[https://stylemail.app/profile](https://github.com/SCCapstone/StyleMail/blob/master/profileedit.PNG)  
+[https://stylemail.app/privacy](https://github.com/SCCapstone/StyleMail/blob/master/termsofuse.PNG)  
+[https://stylemail.app/conditions](https://github.com/SCCapstone/StyleMail/blob/master/termsofuse.PNG)  
+[https://stylemail.app/templates](https://github.com/SCCapstone/StyleMail/blob/master/templateslist.jpg)  
+[https://stylemail.app/savedtemplates](https://github.com/SCCapstone/StyleMail/blob/master/savedtemplates.PNG)  
+[https://stylemail.app/customize](https://github.com/SCCapstone/StyleMail/blob/master/templatecustomization.jpg)  
+[https://stylemail.app/share](https://github.com/SCCapstone/StyleMail/blob/master/Sharesave.PNG)  
 
 # 3. If implementing a REST API, document it. List all methods, parameters, and give an English description of what they do.  
-We do not plan on using a REST API because we plan to import and use the [Firebase Web SDK](https://firebase.google.com/products/realtime-database) to use a Firebase Realtime Database within our web application.  
+We do not plan on using a REST API because we plan to import and use the [Firebase Web SDK](https://firebase.google.com/products/realtime-database) to use a Firebase Realtime Database within our web application (a JSON Tree document-based database that can be accessed by importing the Firebase SDK without the need of a REST API).  
 
 However, if we were to decide later on to make and use a REST API, here is what our API methods and parameters would look like:  
 https://data.stylemail.app/api/v1/users - Get all user data (GET)  
@@ -75,7 +76,7 @@ https://data.stylemail.app/api/v1/templates/delete/{templateid} - Delete a speci
 <img src="https://github.com/SCCapstone/StyleMail/blob/master/sharesave.png" height=458 width=640/>  
 
 # 5. The Database schema: set of tables/documents with list of attributes and their types. Describe each table and attribute in English.  
-**(Bold indicates a table)**  
+**(Bold indicates a node in the JSON tree (Firebase databases are document-based JSON trees)**  
 
 **Profile - How we define our users**  
 Name: string - User’s name  

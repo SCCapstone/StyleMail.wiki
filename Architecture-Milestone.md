@@ -5,7 +5,7 @@ The StyleMail web application will be a mixture with a SPA being the main functi
 We have acquired the domain 'stylemail.app' from [Google Domains](https://domains.google/).  
 [https://stylemail.app/home](https://github.com/SCCapstone/StyleMail/blob/master/Home.jpg)  
 [https://stylemail.app/contact](https://www.figma.com/file/oqx54dGaVBhJMPM2KMDYtE/About-Help-Contact-Page)  
-[https://stylemail.app/](https://github.com/SCCapstone/StyleMail/blob/master/Home.jpg) (Routes to the home page)  
+[https://stylemail.app/](https://github.com/SCCapstone/StyleMail/blob/master/Home.jpg) (Also routes to the home page)  
 [https://stylemail.app/signin](https://github.com/SCCapstone/StyleMail/blob/master/login.jpg)  
 [https://stylemail.app/create](https://github.com/SCCapstone/StyleMail/blob/master/signup.png)  
 [https://stylemail.app/reset](https://github.com/SCCapstone/StyleMail/blob/master/resetpw.png)  

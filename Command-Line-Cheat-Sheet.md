@@ -27,3 +27,7 @@
 **To pull the most recent version of project files from the repo:**  
 1.) `cd` into the directory of your project  
 2.) `git pull origin master` to download the most recent project files (they will appear in the folder after you run this)  
+
+**To view the log associated with the repo:**  
+1.) `cd` into the directory of your project  
+2.) `git log` will show you the log of commits made to the repo. Press ENTER to scroll through the list  

@@ -1,5 +1,5 @@
 **October 25th, 2020**
-Watched all videos in the Git Hub lecture playlist. Set up project on my local machine to connect to the StyleMail repository. Commit and pushed README.md from local computer to StyleMail Repository. Attended group zoom meeting. 
+Watched all videos in the Git Hub lecture playlist. Set up project on my local machine to connect to the StyleMail repository. Commit and pushed README.md from local computer to StyleMail Repository. Attended group zoom meeting. Created branch and pull request to edit the App.js file and then merged my commit to the master branch.
  
 **October 18th, 2020**
 Watched the Design Processes and Architecture Milestone lectures. Created the Architecture Google Doc to collaborate and work together as a team for the milestone. Attended group meeting. Worked on database schema, queries, URL landings of the Architecture Milestone.

@@ -7,6 +7,11 @@
   
 ## Mac
 
+## npm
+**To start your React app in your browser:**  
+1.) `cd` into the folder where you can see the "src" folder  
+2.) `npm start` will run your React app in a new browser window at http://localhost:3000/  
+
 ## Git
 **To initially set up the project on your computer:**  
 1.) `cd` into the folder(directory) where your project files are/will be  

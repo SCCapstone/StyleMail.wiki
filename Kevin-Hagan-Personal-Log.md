@@ -1,3 +1,10 @@
+# October 25th, 2020
+
+1. Completed Version Control Milestone 
+2. Met with Team on Zoom 
+3. Continued learning react 
+
+
 # October 18th, 2020
 1. Watched Architecture and Web Application Development Lectures
 2. Met with the team about Architecture milestone 

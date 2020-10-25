@@ -1,3 +1,5 @@
+# October 25, 2020
+I watched all four of the git and revision control lectures for this week. I did not attend the weekly group zoom meeting due to a job interview. I created my branch "Sierra-Branch", edited the App.js, did a pull request, and finally merged my commit to the master branch
 # October 11, 2020
 I watched the Development Methodologies lecture before I started the other assignments for this week. I completed my Research milestone, and submitted everything via Github. I attended the team meeting on Wednesday and contributed to the Requirements document.
 # October 4, 2020

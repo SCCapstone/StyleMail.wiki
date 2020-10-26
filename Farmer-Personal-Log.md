@@ -34,3 +34,8 @@
 * Continued work on JS.
 * Acquired the domain "stylemail.app" for the project.
 * Worked with the group to complete the Architecture Milestone.
+
+## October 25th
+* Completed the Source Control Milestone.
+* Attended group zoom meeting.
+* Continued work on JS and react.

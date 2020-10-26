@@ -39,7 +39,8 @@
 * Organized talking points for next Zoom meeting about the upcoming Source Control Milestone  
 
 10/19/20 - 10/25/20  
-* 
+* Completed the Source Control Milestone  
+* Added a Hello World React app to the repo so something compiles  
 
 10/26/20 - 11/1/20  
 * 

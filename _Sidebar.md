@@ -25,5 +25,10 @@ _______________________
 * [Requirements Milestone](https://github.com/SCCapstone/StyleMail/wiki/Requirements-Milestone)
 * [Architecture Milestone](https://github.com/SCCapstone/StyleMail/wiki/Architecture-Milestone)
 
+### Considerations Milestone
+* [Ethical Issues](https://github.com/SCCapstone/StyleMail/wiki/Ethical-Issues)
+* [Legal Issues](https://github.com/SCCapstone/StyleMail/wiki/Legal-Issues)
+* [Security Issues](https://github.com/SCCapstone/StyleMail/wiki/Security-Issues)
+
 ### Resources
 * [Command Line](https://github.com/SCCapstone/StyleMail/wiki/Command-Line-Cheat-Sheet)

@@ -33,6 +33,10 @@
 1.) `cd` into the directory of your project  
 2.) `git pull origin master` to download the most recent project files (they will appear in the folder after you run this)  
 
+**To undo (revert) the last commit:**  
+1.) `cd` into the directory of your project  
+2.) `git revert <HASH>` will perform a commit with the exact opposite operations as the commit associated with the HASH which will undo  
+
 **To view the log associated with the repo:**  
 1.) `cd` into the directory of your project  
 2.) `git log` will show you the log of commits made to the repo. Press ENTER to scroll through the list  

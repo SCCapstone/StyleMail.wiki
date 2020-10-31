@@ -1,3 +1,6 @@
+# November 1, 2020
+I worked two of the questions dealing with Legal Considerations for our deliverables this week as well as edit questions in the Ethical and Security 
+Considerations.
 # October 25, 2020
 I watched all four of the git and revision control lectures for this week. I did not attend the weekly group zoom meeting due to a job interview. I created my branch "Sierra-Branch", edited the App.js, did a pull request, and finally merged my commit to the master branch
 # October 11, 2020

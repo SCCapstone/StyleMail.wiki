@@ -1,3 +1,8 @@
+# November 1st, 2020
+1. Met with team to discuss Ethical, Legal, and security Considerations milestone 
+2. Continued learning React in preparation for upcoming POC milestone 
+
+
 # October 25th, 2020
 
 1. Completed Version Control Milestone 

@@ -1,3 +1,5 @@
 ## Identify sensitive information kept by your software. Explain how you plan to protect it.
+* Sensitive content in our app will include users’ passwords (if registered directly through our app and not an outside service). Using Firebase as our database service, we will encrypt the passwords and store them behind firewalls and access rules.  
 
 ## Identify possible attack vectors, that is, ways malicious users could try to use your software to escalate their privileges. This includes root access to your server, access to other user’s sensitive information (say via XSS attacks), root access to your database, etc. Explain the protection plan.
+* Since our backend consists fully from Firebase, escalating privileges will be nearly impossible due to the team’s access emails being locked behind complex passwords and two-factor authentication. Access to users’ data will also have extensive access rules when information is being pulled to and from our app when accessing the database. Since we are using a database, we will also test and be sure that attacks such as Google dorking will not be possible.

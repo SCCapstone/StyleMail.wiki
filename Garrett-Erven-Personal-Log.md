@@ -43,7 +43,8 @@
 * Added a Hello World React app to the repo so something compiles  
 
 10/26/20 - 11/1/20  
-* 
+* Completed Ethical, Legal, and Security Considerations Milestone  
+* Began coding proof of concept and dividing and assigning requirements to team members  
 
 11/2/20 - 11/8/20  
 *

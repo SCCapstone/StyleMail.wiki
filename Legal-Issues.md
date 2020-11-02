@@ -1,3 +1,12 @@
 ## Is your software violating any licensing agreements? List all third-party software you plan to use and ensure that you have the right to use as you plan.  
+* No, our software does not violate any licensing agreements. We will be using a lot of Application Programming Interfaces (APIs) that are not copyrightable because they are functional in nature.  
+* Github - We have a right to use Github under our student account to compile and deploy software for our web application.  
+
 ## Are there any intellectual property constraints placed by your client? or by the owner of some dataset, you need to use? List them.  
+* Copyrights or registered trademarks of the client  
+* Fonts that are trademarked by the owner  
+* Copyrights? StyleMail Trademark? Piracy?  
+
 ## Can your users use your app to break the law? post copyright works on your web app? steal information? etc.  
+* StyleMail allows the opportunity for any user to create templates at no cost. Since StyleMail invites user creation and use, there will be Terms and Conditions that a user consents to when creating an account and using the system. This will acknowledge consent that any templates used and created have the opportunity to be used and displayed by other users. Copyright is always a possibility when having a website that allows for user input. All templates that are created will be reviewed and if found to infringe upon any copyright laws will be immediately removed and the user will be notified of this. StyleMail does not tolerate any violations of Copyright laws. All user information will be stored behind firewalls and access rules including two-factor authentication. As much security that is put into place, vulnerabilities are still possible and every user will be made known of data and personal information that is collected from them within the Privacy Policy. When creating an account and using the site, the user is agreeing to all terms and conditions and the policies set in place. StyleMail does not tolerate any violations of the law and if it is found that a user is breaking the law through our web application, they will immediately be disabled and the correct authorities will be contacted right away.  
+### 

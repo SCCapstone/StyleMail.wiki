@@ -39,3 +39,8 @@
 * Completed the Source Control Milestone.
 * Attended group zoom meeting.
 * Continued work on JS and react.
+
+## November 1st
+* Worked on the Ethical, Legal, and Security Considerations Milestone with the group.
+* Attended group zoom meeting.
+* Began work on PoC milestone.

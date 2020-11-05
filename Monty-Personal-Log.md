@@ -1,3 +1,6 @@
+**November 8th, 2020** 
+Continued reviewing and reading upon the Proof of Concept Milestone.
+
 **November 1st, 2020**
 Created wiki page for the Ethical, Legal, and Security Considerations Milestone. Attended weekly group zoom meeting. Participated in working on the milestone.
 

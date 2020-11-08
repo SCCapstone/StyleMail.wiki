@@ -1,3 +1,9 @@
+# November 8th, 2020
+1. Continued learning React 
+2. Started reading on POC milestone
+
+
+
 # November 1st, 2020
 1. Met with team to discuss Ethical, Legal, and security Considerations milestone 
 2. Continued learning React in preparation for upcoming POC milestone 

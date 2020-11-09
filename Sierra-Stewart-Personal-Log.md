@@ -1,5 +1,5 @@
 # November 8, 2020
-I have been researching ways to implement our requirements into the React application.
+I have been researching ways to implement our requirements, mainly requirements 1 and 2, into the React application.
 # November 1, 2020
 I worked two of the questions dealing with Legal Considerations for our deliverables this week as well as edit questions in the Ethical and Security 
 Considerations.

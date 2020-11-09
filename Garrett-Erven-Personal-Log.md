@@ -47,7 +47,7 @@
 * Began coding proof of concept and dividing and assigning requirements to team members  
 
 11/2/20 - 11/8/20  
-*
+* Continued coding proof of concept and outlining plan with team
 
 11/9/20 - 11/15/20  
 *

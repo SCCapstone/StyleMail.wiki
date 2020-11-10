@@ -44,3 +44,8 @@
 * Worked on the Ethical, Legal, and Security Considerations Milestone with the group.
 * Attended group zoom meeting.
 * Began work on PoC milestone.
+
+## November 7th
+* Continued research into Firebase.
+* Worked on reactjs test project using Firebase.
+* Beginning work on PoC.

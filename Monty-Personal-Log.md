@@ -1,3 +1,6 @@
+**November 15th, 2020**
+Continued reviewing and working about the Proof of Concept Milestone. Attended weekly group zoom meeting. Starting to work into the Ethical/Privacy Page and Contact page.
+
 **November 8th, 2020** 
 Continued reviewing and reading upon the Proof of Concept Milestone.
 

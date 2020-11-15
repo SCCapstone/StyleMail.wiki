@@ -1,3 +1,11 @@
+
+#November 15th, 2020
+1. Met with team via Zoom to delagate work for upcoming POC milestone 
+2. Began work on SignUp and Login with Firebase
+
+
+
+
 # November 8th, 2020
 1. Continued learning React 
 2. Started reading on POC milestone

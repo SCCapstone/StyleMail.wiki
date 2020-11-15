@@ -49,3 +49,7 @@
 * Continued research into Firebase.
 * Worked on reactjs test project using Firebase.
 * Beginning work on PoC.
+
+## November 15th
+* Attended group zoom meeting.
+* Continued work on the PoC milestone.

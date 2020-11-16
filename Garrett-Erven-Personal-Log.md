@@ -50,7 +50,9 @@
 * Continued coding proof of concept and outlining plan with team
 
 11/9/20 - 11/15/20  
-*
+* Deployed stands alone web pages to Github pages and web app to Google Firebase Hosting  
+* Helped setup Github action for continuous deployment to Firebase Hosting  
+* Delegated work to the team  
 
 11/16/20 - 11/22/20  
 *

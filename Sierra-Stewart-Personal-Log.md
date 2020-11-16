@@ -1,3 +1,5 @@
+# November 15, 2020
+I attended our weekly zoom meeting. I am working on the home page for the Proof of Concept milestone. Having issues with testing the code. Need to resolve before doing a merge request.
 # November 8, 2020
 I have been researching ways to implement our requirements, mainly requirements 1 and 2, into the React application.
 # November 1, 2020

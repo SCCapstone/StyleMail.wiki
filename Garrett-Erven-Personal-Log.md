@@ -55,7 +55,8 @@
 * Delegated work to the team  
 
 11/16/20 - 11/22/20  
-*
+* Added to the Terms of Use Page, Privacy Policy Page, Contact Page, Home Page, and Help Page  
+* Read more into Firebase user authentication  
 
 11/23/20 - 11/29/20  
 *

@@ -1,3 +1,7 @@
+# November 29th, 2020
+1. Started working on the template in an offline react app 
+
+
 # November 22nd, 2020
 1. Made a test react app where users can log in and signup with Password and Email that is authenticated through firebase 
 

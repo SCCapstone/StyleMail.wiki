@@ -1,4 +1,7 @@
-**November 21st, 2020**
+**November 29th, 2020**
+Continued working on editing the PoC Milestone, attended the weekly group meeting, worked on Contact page and terms/privacy pages.
+
+**November 22nd, 2020**
 Continued working through the Proof of Concept Milestone. Finished up the Terms and Privacy Pages. Starting working on Contact page.
 
 **November 15th, 2020**

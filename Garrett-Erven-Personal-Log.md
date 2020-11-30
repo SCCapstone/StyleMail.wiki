@@ -59,7 +59,7 @@
 * Read more into Firebase user authentication  
 
 11/23/20 - 11/29/20  
-*
+* Helped create user login and CRUD a simple template requirements  
 
 11/30/20 - 12/6/20  
 *

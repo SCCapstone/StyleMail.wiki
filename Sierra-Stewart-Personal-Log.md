@@ -1,4 +1,6 @@
-# November 15, 2020
+# November 29, 2020
+Working on Proof of Concept. Finished all requirements for Requirement 1. Attended the team meeting on Zoom on Tuesday. Created the Proof of Concept PowerPoint and completed the first slide of PowerPoint.
+# November 21, 2020
 Working on Proof of Concept. Finished Requirements 1.3 and 1.4. Working on fixing my merge requests so I can finish up the rest of the requirements for Requirement 1.
 # November 15, 2020
 I attended our weekly zoom meeting. I am working on the home page for the Proof of Concept milestone. Having issues with testing the code. Need to resolve before doing a merge request.

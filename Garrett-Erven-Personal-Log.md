@@ -62,4 +62,4 @@
 * Helped create user login and CRUD a simple template requirements  
 
 11/30/20 - 12/6/20  
-*
+* Created and added to Google Slides presentation and recorded PoC Demo Video with Sierra

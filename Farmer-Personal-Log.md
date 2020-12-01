@@ -45,7 +45,7 @@
 * Attended group zoom meeting.
 * Began work on PoC milestone.
 
-## November 7th
+## November 8th
 * Continued research into Firebase.
 * Worked on reactjs test project using Firebase.
 * Beginning work on PoC.
@@ -53,3 +53,14 @@
 ## November 15th
 * Attended group zoom meeting.
 * Continued work on the PoC milestone.
+
+## November 22th
+* Continued work on PoC milestone.
+* Added login, signup, reset password, and protected route to inner application.
+* Partially implemented a regular email login feature.
+
+## November 29th
+* Implemented a fully functional login feature with firebase authentication.
+
+## December 6th
+* Working...

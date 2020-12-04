@@ -63,3 +63,4 @@
 
 11/30/20 - 12/6/20  
 * Created and added to Google Slides presentation and recorded PoC Demo Video with Sierra
+* Held final meeting for 490 with team to schedule requirements for next semester's releases

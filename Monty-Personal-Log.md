@@ -1,3 +1,9 @@
+**January 17th, 2021**
+Got caught up with due dates for the Spring semester. Waiting to plan weekly group meeting
+
+
+
+
 **November 29th, 2020**
 Continued working on editing the PoC Milestone, attended the weekly group meeting, worked on Contact page and terms/privacy pages.
 

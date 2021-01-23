@@ -1,3 +1,6 @@
+**January 24th, 2021**
+Attended group meeting to discuss upcoming milestones. Took a look into the testing milestone due next weekend and began to process ideas for that.
+
 **January 17th, 2021**
 Got caught up with due dates for the Spring semester. Waiting to plan weekly group meeting
 

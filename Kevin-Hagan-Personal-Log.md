@@ -3,7 +3,7 @@
 2. Met with group to discuss testing ideas
 
 # January 17th, 2020
-1. Familiarized myself with the upcoming deadlines and projects for the spring semester. 
+1. Familiarized myself with the upcoming deadlines for the spring semester. 
 2. Group agreed on a meeting time 
 
 # November 29th, 2020

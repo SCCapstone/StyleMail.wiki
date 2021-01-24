@@ -66,21 +66,24 @@
 * Held final meeting for 490 with team to schedule requirements for next semester's releases
 
 12/7/20 - 12/13/20  
-Spring Break  
+SPRING BREAK  
 
 12/14/20 - 12/20/20  
-Spring Break  
+SPRING BREAK  
 
 12/21/20 - 12/27/20  
-Spring Break  
+SPRING BREAK  
 
 12/28/20 - 1/3/21  
-Spring Break  
+SPRING BREAK  
 
 1/4/21 - 1/10/21  
-Spring Break  
+SPRING BREAK  
 
 1/11/21 - 1/17/21  
-
+* Decided on a new regular meeting time for the spring semester  
+* Held first meeting for the spring semester  
+* Brainstormed ideas for testing milestone (unit test and behavioral test)  
 
 1/18/21 - 1/24/21  
+* Divided issues between the team and entered them into Github  

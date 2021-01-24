@@ -1,3 +1,5 @@
+# January 24, 2021
+Researching the best unit and behavioral tests to use and how to implement them for our project. Also attended the group meeting on Tuesday.
 # November 29, 2020
 Working on Proof of Concept. Finished all requirements for Requirement 1. Attended the team meeting on Zoom on Tuesday. Created the Proof of Concept PowerPoint and completed the first slide of PowerPoint.
 # November 21, 2020

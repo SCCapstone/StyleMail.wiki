@@ -66,19 +66,19 @@
 * Held final meeting for 490 with team to schedule requirements for next semester's releases
 
 12/7/20 - 12/13/20  
-SPRING BREAK  
+WINTER BREAK  
 
 12/14/20 - 12/20/20  
-SPRING BREAK  
+WINTER BREAK  
 
 12/21/20 - 12/27/20  
-SPRING BREAK  
+WINTER BREAK  
 
 12/28/20 - 1/3/21  
-SPRING BREAK  
+WINTER BREAK  
 
 1/4/21 - 1/10/21  
-SPRING BREAK  
+WINTER BREAK  
 
 1/11/21 - 1/17/21  
 * Decided on a new regular meeting time for the spring semester  

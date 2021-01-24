@@ -1,11 +1,17 @@
+# January 24th, 2020
+1. Began brainstorming for upcoming testing milestone 
+2. Met with group to discuss testing ideas
+
+# January 17th, 2020
+1. Familiarized myself with the upcoming deadlines and projects for the spring semester. 
+2. Group agreed on a meeting time 
+
 # November 29th, 2020
 1. Started working on the template in an offline react app 
 
 
 # November 22nd, 2020
 1. Made a test react app where users can log in and signup with Password and Email that is authenticated through firebase 
-
-
 
 
 

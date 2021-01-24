@@ -64,3 +64,23 @@
 11/30/20 - 12/6/20  
 * Created and added to Google Slides presentation and recorded PoC Demo Video with Sierra
 * Held final meeting for 490 with team to schedule requirements for next semester's releases
+
+12/7/20 - 12/13/20  
+Spring Break  
+
+12/14/20 - 12/20/20  
+Spring Break  
+
+12/21/20 - 12/27/20  
+Spring Break  
+
+12/28/20 - 1/3/21  
+Spring Break  
+
+1/4/21 - 1/10/21  
+Spring Break  
+
+1/11/21 - 1/17/21  
+
+
+1/18/21 - 1/24/21  

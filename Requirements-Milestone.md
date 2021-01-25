@@ -133,7 +133,7 @@ Proof of Concept requirements have been **bolded** below and have been added to 
 7.4. Templates will be listed in a grid with their titles and an image thumbnail as a preview  
 7.5. Clicking on the thumbnail of a template will open the template in the [Template Customization](https://github.com/SCCapstone/StyleMail/blob/master/templatecustomization.jpg) page where the user will be able to customize the template before emailing, printing, or saving  
 7.6. Users will be able to navigate to the [All Templates](https://github.com/SCCapstone/StyleMail/blob/master/templateslist.jpg) menu page from this page  
-7.6. Users will be able to navigate to the [Saved Templates](https://github.com/SCCapstone/StyleMail/blob/master/savedtemplates.PNG) menu page from this page via a navigation bar  
+7.7. Users will be able to navigate to the [Saved Templates](https://github.com/SCCapstone/StyleMail/blob/master/savedtemplates.PNG) menu page from this page via a navigation bar  
 7.8. Users will be able to navigate to the [Contact](https://github.com/SCCapstone/StyleMail/blob/master/helpcontact.jpg) menu from this page via a navigation bar  
 7.9. Users will be able to navigate to the [Profile Edit](https://github.com/SCCapstone/StyleMail/blob/master/profileedit.PNG) page from this page via a navigation bar  
 7.10. Users will be able to sign out of their StyleMail account from this page using the navigation bar  

@@ -9,58 +9,62 @@
 * Created the Persona of Clark and his user story.
 * Continued working on JS.
 
-## September 22nd
+## September 22nd, 2020
 * Continued working on JS
 * Reviewed HTML and CSS
 * Started work on Figma with the group.
 
-## September 27th
+## September 27th, 2020
 * Attended group meeting.
 * Created the Profile Page on Figma.
 * Created writeup for Profile Page.
 * Continued work on JS
 
-## October 4th
+## October 4th, 2020
 * Continued work on React and js.
 * Continued work on milestone 3.
 
-## October 11th
+## October 11th, 2020
 * Finished Research Milestone project. I created a small todo list app using React and Node. Here is the link to the project's repo: https://github.com/SCCapstone/m3-alecfarmer along with the link to the video demo: https://youtu.be/Gghzkm1USdo
 * Attended group meeting over zoom.
 * Worked with the group to list out requirements for our app.
 
-## October 18th
+## October 18th, 2020
 * Attended group zoom meeting.
 * Continued work on JS.
 * Acquired the domain "stylemail.app" for the project.
 * Worked with the group to complete the Architecture Milestone.
 
-## October 25th
+## October 25th, 2020
 * Completed the Source Control Milestone.
 * Attended group zoom meeting.
 * Continued work on JS and react.
 
-## November 1st
+## November 1st, 2020
 * Worked on the Ethical, Legal, and Security Considerations Milestone with the group.
 * Attended group zoom meeting.
 * Began work on PoC milestone.
 
-## November 8th
+## November 8th, 2020
 * Continued research into Firebase.
 * Worked on reactjs test project using Firebase.
 * Beginning work on PoC.
 
-## November 15th
+## November 15th, 2020
 * Attended group zoom meeting.
 * Continued work on the PoC milestone.
 
-## November 22th
+## November 22th, 2020
 * Continued work on PoC milestone.
 * Added login, signup, reset password, and protected route to inner application.
 * Partially implemented a regular email login feature.
 
-## November 29th
+## November 29th, 2020
 * Implemented a fully functional login feature with firebase authentication.
 
-## December 6th
-* Working...
+## January 17th, 2021
+* Met with the group to discuss plans for the semester.
+* Planned a new meeting schedule that suited everyone.
+
+## January 24th, 2021
+* Continued research for the testing milestone.

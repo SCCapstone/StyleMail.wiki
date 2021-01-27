@@ -1,3 +1,6 @@
+**January 27th, 2021**
+Attended group meeting to discuss the Testing milestone, along with planning for all milestones due this semester. Worked/looked through Selenium IDE. Began looking/working for the Beta release.
+
 **January 24th, 2021**
 Attended group meeting to discuss upcoming milestones. Took a look into the testing milestone due next weekend and began to process ideas for that.
 

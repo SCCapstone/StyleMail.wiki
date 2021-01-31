@@ -1,3 +1,7 @@
+# January 31th, 2020
+1. Created behavioral test to test the login functionality 
+2. Began
+
 # January 24th, 2020
 1. Began brainstorming for upcoming testing milestone 
 2. Met with group to discuss testing ideas

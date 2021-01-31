@@ -68,3 +68,7 @@
 
 ## January 24th, 2021
 * Continued research for the testing milestone.
+
+## January 31st, 2021
+* Met with the group to discuss upcoming milestones.
+* Added two unit tests to the project for the testing milestone.

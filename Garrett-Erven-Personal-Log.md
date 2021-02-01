@@ -89,6 +89,8 @@ WINTER BREAK
 * Divided issues between the team and entered them into Github  
 
 1/25/21 - 1/31/21  
+* Helped implemented unit and behavioral test and create instructions on how to run them for readme  
+* Continued working on beta issues  
 
 2/1/21 - 2/7/21  
 

@@ -93,6 +93,8 @@ WINTER BREAK
 * Continued working on beta issues  
 
 2/1/21 - 2/7/21  
+* All issues assigned to team members  
+* Began coding mechanism for sending emails and customizing templates  
 
 2/8/21 - 2/14/21  
 

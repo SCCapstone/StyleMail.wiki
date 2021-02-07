@@ -1,3 +1,6 @@
+**February 7th, 2021**
+Attended group meeting, worked on Navigation bar for beta release.
+
 **January 27th, 2021**
 Attended group meeting to discuss the Testing milestone, along with planning for all milestones due this semester. Worked/looked through Selenium IDE. Began looking/working for the Beta release.
 

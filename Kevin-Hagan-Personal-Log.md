@@ -1,12 +1,16 @@
-# January 31th, 2020
+# Feburary 7th, 2021
+1. Began working on storing HTML template with firebase 
+2. Met with team to finish delegating remaining tasks  
+
+# January 31th, 2021
 1. Created behavioral test to test the login functionality 
 2. Met with team to begin delegating other issues 
 
-# January 24th, 2020
+# January 24th, 2021
 1. Began brainstorming for upcoming testing milestone 
 2. Met with group to discuss testing ideas
 
-# January 17th, 2020
+# January 17th, 2021
 1. Familiarized myself with the upcoming deadlines for the spring semester. 
 2. Group agreed on a meeting time 
 

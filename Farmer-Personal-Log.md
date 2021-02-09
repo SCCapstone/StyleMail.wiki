@@ -72,3 +72,7 @@
 ## January 31st, 2021
 * Met with the group to discuss upcoming milestones.
 * Added two unit tests to the project for the testing milestone.
+
+## February 7, 2021
+* Met with the group to plan out issues to handle.
+* Continued work on Firestore database.

@@ -1,3 +1,5 @@
+# February 7, 2021
+Attended the team meeting. I had issues running the code and spent the majority of the week fixing that.
 # January 24, 2021
 Researching the best unit and behavioral tests to use and how to implement them for our project. Also attended the group meeting on Tuesday.
 # November 29, 2020

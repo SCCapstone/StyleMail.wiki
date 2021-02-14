@@ -1,3 +1,6 @@
+**February 14th, 2021**
+Attended group meeting and continued working on Navigation bar. Still working on getting the navigation bar to switch over on the web deployed application. Working on the wedding and Valentines templates.
+
 **February 7th, 2021**
 Attended group meeting, worked on Navigation bar for beta release.
 

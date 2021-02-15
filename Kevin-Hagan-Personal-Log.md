@@ -1,3 +1,8 @@
+# Feburary 14th, 2021
+1. Setup firebase upload/download to handle all elements in an email template
+2. Met with the team to split up templates  
+3. Began working on business meeting template  
+
 # Feburary 7th, 2021
 1. Began working on storing HTML template with firebase 
 2. Met with team to finish delegating remaining tasks  

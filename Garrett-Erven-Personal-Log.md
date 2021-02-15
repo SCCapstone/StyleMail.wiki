@@ -97,6 +97,8 @@ WINTER BREAK
 * Began coding mechanism for sending emails and customizing templates  
 
 2/8/21 - 2/14/21  
+* Finished email delivery system. Began working on the React user interface for editing the templates  
+* Began making birthday and business memo templates  
 
 2/15/21 - 2/21/21  
 

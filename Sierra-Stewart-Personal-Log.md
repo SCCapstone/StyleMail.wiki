@@ -1,4 +1,4 @@
-# February 7, 2021
+# February 14, 2021
 Attended the team meeting. I created the first two of my html templates - thank you and graduation templates. Will continue working on the last template as well as recreating the navigation bar on the home html page to match the navigation bar in the react application.
 # February 7, 2021
 Attended the team meeting. I had issues running the code and spent the majority of the week fixing that.

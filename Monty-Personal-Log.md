@@ -1,3 +1,6 @@
+**February 21st, 2021**
+Attended team meeting. Completed and pushed the valentines day and save the date templates.
+
 **February 14th, 2021**
 Attended group meeting and continued working on Navigation bar. Still working on getting the navigation bar to switch over on the web deployed application. Working on the wedding and Valentines templates.
 

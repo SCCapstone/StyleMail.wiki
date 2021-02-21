@@ -1,5 +1,5 @@
 
-#Feburary 21st, 2021
+# Feburary 21st, 2021
 1. Created a Search Method for templates stored in firebase
 2. Created a way to edit templates stored in firebase.
 3. Finished my Get Well and Teacher Appreciation Templates

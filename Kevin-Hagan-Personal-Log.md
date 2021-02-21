@@ -1,7 +1,14 @@
+
+#Feburary 21st, 2021
+1. Created a Search Method for templates stored in firebase
+2. Created a way to edit templates stored in firebase.
+3. Finished my Get Well and Teacher Appreciation Templates
+4. Attended meetings to coordinate details for the upcoming deadline 
+
 # Feburary 14th, 2021
 1. Setup firebase upload/download to handle all elements in an email template
 2. Met with the team to split up templates  
-3. Began working on business meeting template  
+3. Began working on getwell template  
 
 # Feburary 7th, 2021
 1. Began working on storing HTML template with firebase 

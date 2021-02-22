@@ -1,3 +1,5 @@
+# February 21, 2021
+Attended the team meeting. Working on fixing the navigation bar as we are receiving 404 errors when accessing the pages and other html templates.
 # February 14, 2021
 Attended the team meeting. I created the first two of my html templates - thank you and graduation templates. Will continue working on the last template as well as recreating the navigation bar on the home html page to match the navigation bar in the react application.
 # February 7, 2021

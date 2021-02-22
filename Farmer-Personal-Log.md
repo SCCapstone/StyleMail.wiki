@@ -76,3 +76,11 @@
 ## February 7, 2021
 * Met with the group to plan out issues to handle.
 * Continued work on Firestore database.
+
+## February 14, 2021
+* Fully implemented creating and saving templates through Firestore database.
+* Continued work on Firebase and template editing.
+
+## February 21, 2021
+* Completed the Christmas Pary Invite and Good Luck templates.
+* Continued work on Firebase intergration.

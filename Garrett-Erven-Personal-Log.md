@@ -101,6 +101,8 @@ WINTER BREAK
 * Began making birthday and business memo templates  
 
 2/15/21 - 2/21/21  
+* Completed edit template page  
+* Finished making my portion of sample templates  
 
 2/22/21 - 2/28/21  
 

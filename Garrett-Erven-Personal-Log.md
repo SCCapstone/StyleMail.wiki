@@ -105,7 +105,7 @@ WINTER BREAK
 * Finished making my portion of sample templates  
 
 2/22/21 - 2/28/21  
-* Worked with the team to finish the beta release  
+* Worked with the team to finish coding and deploying the beta release  
 
 3/1/21 - 3/7/21  
 

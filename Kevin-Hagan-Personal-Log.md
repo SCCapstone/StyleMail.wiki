@@ -1,3 +1,6 @@
+#Feburary 28th, 2021
+1. Added Edit and search to master branch
+2. Worked with team to get app deployed and troubleshoot
 
 # Feburary 21st, 2021
 1. Created a Search Method for templates stored in firebase

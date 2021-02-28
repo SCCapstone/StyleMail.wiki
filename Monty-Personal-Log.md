@@ -1,3 +1,6 @@
+**February 28th, 2021**
+Attended team meeting. Finished up the Beta Release milestone with team for due date.
+
 **February 21st, 2021**
 Attended team meeting. Completed and pushed the valentines day and save the date templates.
 

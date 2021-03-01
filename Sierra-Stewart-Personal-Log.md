@@ -1,3 +1,5 @@
+# February 28, 2021
+Attended the team meeting. Created and validated that all html templates were compatible with being sent in email.
 # February 21, 2021
 Attended the team meeting. Working on fixing the navigation bar as we are receiving 404 errors when accessing the pages and other html templates.
 # February 14, 2021

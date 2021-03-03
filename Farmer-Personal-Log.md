@@ -73,14 +73,23 @@
 * Met with the group to discuss upcoming milestones.
 * Added two unit tests to the project for the testing milestone.
 
-## February 7, 2021
+## February 7th, 2021
 * Met with the group to plan out issues to handle.
 * Continued work on Firestore database.
 
-## February 14, 2021
+## February 14th, 2021
 * Fully implemented creating and saving templates through Firestore database.
 * Continued work on Firebase and template editing.
 
-## February 21, 2021
+## February 21st, 2021
 * Completed the Christmas Pary Invite and Good Luck templates.
 * Continued work on Firebase intergration.
+
+## February 28th, 2021
+* Added Firebase entry functionality to 'EditTemplateCustom' and 'EditTemplateSample'
+* Implemented Firebase functionality into Send Log along with styling
+* Adapted navbar links to work with the private router
+* Added new login, signup, and forgot password forms with logo
+* Added Firebase timestamp entry for user account creation
+* Cleaned up / added comments in more files
+* Deployed current project to Firebase

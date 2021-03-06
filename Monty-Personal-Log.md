@@ -1,3 +1,6 @@
+**March 7th, 2021**
+Attended team meeting and discussed what we have left with the project and what we need to get done for the RC1 Milestone. Reviewed feedback from the Beta Release milestone.
+
 **February 28th, 2021**
 Attended team meeting. Finished up the Beta Release milestone with team for due date.
 

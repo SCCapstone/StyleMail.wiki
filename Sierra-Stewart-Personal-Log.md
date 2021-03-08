@@ -1,3 +1,5 @@
+# March 7, 2021
+Attended the team meeting. Fixing style issues from the Beta Release.
 # February 28, 2021
 Attended the team meeting. Created and validated that all html templates were compatible with being sent in email.
 # February 21, 2021

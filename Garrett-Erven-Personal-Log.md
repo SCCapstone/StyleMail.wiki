@@ -108,6 +108,8 @@ WINTER BREAK
 * Worked with the team to finish coding and deploying the beta release  
 
 3/1/21 - 3/7/21  
+* Worked with team to choose the surprise feature for RC1 release  
+* Worked with team to divide issues for the RC1 release  
 
 3/8/21 - 3/14/21  
 

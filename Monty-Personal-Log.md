@@ -1,5 +1,5 @@
 **March 14th, 2021**
-Attended team meeting. Solved issues with the navigation bar. Added it to the missing edit template page. fixed the navigation with help, contact, privacy policy, and terms pages so that they are included within the application.
+Attended team meeting. Solved issues with the navigation bar. Added it to the missing edit template page. fixed the navigation with help, contact, privacy policy, and terms pages so that they are included within the application. Will continue to work on styling of these pages.
 
 **March 7th, 2021**
 Attended team meeting and discussed what we have left with the project and what we need to get done for the RC1 Milestone. Reviewed feedback from the Beta Release milestone.

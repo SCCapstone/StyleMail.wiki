@@ -1,3 +1,6 @@
+# March 7th, 2021
+1. Met with the team to discuss RC1 Milestone 
+
 # Feburary 28th, 2021
 1. Added Edit and search to master branch
 2. Worked with team to get app deployed and troubleshoot

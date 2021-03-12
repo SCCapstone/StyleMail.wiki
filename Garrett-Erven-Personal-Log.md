@@ -109,9 +109,11 @@ WINTER BREAK
 
 3/1/21 - 3/7/21  
 * Worked with team to choose the surprise feature for RC1 release  
-* Worked with team to divide issues for the RC1 release  
+* Worked with team to divide the responsibility of issues for the RC1 release  
 
 3/8/21 - 3/14/21  
+* Began working with the team to fix bugs pointed out by graders in beta release  
+* Finalized RC1 issues on Github (added clear descriptions)  
 
 3/15/21 - 3/21/21  
 

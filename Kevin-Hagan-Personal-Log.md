@@ -1,3 +1,6 @@
+# March 14th, 2021
+1. Began working on adding a thumbnail to the list of templates
+
 # March 7th, 2021
 1. Met with the team to discuss RC1 Milestone 
 

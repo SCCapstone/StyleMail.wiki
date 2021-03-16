@@ -116,6 +116,8 @@ WINTER BREAK
 * Finalized RC1 issues on Github (added clear descriptions)  
 
 3/15/21 - 3/21/21  
+* Worked on replacing basic text area with a rich text editor  
+* Added more to basic template HTML and CSS code to make them more visually aesthetic  
 
 3/22/21 - 3/28/21  
 

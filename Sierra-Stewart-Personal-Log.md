@@ -1,4 +1,6 @@
 # March 14, 2021
+Researching page transitions and other ways to make the website look more professional.
+# March 14, 2021
 Attended the team meeting. Still fixing style issues from the Beta Release and working on RC1 issues.
 # March 7, 2021
 Attended the team meeting. Fixing style issues from the Beta Release.

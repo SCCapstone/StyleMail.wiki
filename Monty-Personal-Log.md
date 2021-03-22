@@ -1,3 +1,6 @@
+**March 21st, 2021**
+Continued researching/working on ways to style the pages better and have efficient navigation.
+
 **March 14th, 2021**
 Attended team meeting. Solved issues with the navigation bar. Added it to the missing edit template page. fixed the navigation with help, contact, privacy policy, and terms pages so that they are included within the application. Will continue to work on styling of these pages.
 

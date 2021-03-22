@@ -1,3 +1,6 @@
+# March 21st, 2021
+1. Added colorful thumbnails to the edit templates page
+
 # March 14th, 2021
 1. Began working on adding a thumbnail to the list of templates
 

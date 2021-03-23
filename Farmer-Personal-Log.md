@@ -83,7 +83,7 @@
 
 ## February 21st, 2021
 * Completed the Christmas Pary Invite and Good Luck templates.
-* Continued work on Firebase intergration.
+* Continued work on Firebase integration.
 
 ## February 28th, 2021
 * Added Firebase entry functionality to 'EditTemplateCustom' and 'EditTemplateSample'
@@ -93,3 +93,12 @@
 * Added Firebase timestamp entry for user account creation
 * Cleaned up / added comments in more files
 * Deployed current project to Firebase
+
+## March 7th, 2021
+* Continued work on fixing issues from beta milestone.
+
+# March 14th, 2021
+* Continued work on fixing issues from beta milestone.
+
+# March 21st, 2021
+* Continued work on fixing issues from beta milestone

@@ -1,3 +1,6 @@
+# March 28st, 2021
+1. Merged thumbnails into main 
+
 # March 21st, 2021
 1. Added colorful thumbnails to the edit templates page
 

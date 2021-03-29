@@ -120,6 +120,7 @@ WINTER BREAK
 * Added more to basic template HTML and CSS code to make them more visually aesthetic  
 
 3/22/21 - 3/28/21  
+* Worked on adding functionality to send emails anonymously (secret Santa cards for example) as well as sending emails to multiple recipients  
 
 3/29/21 - 4/4/21  
 

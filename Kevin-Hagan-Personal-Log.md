@@ -1,5 +1,6 @@
 # March 28st, 2021
-1. Merged thumbnails into main 
+1. Met with the team to discuss RC1 milestone 
+2. Merged thumbnails into main and fixed some bugs 
 
 # March 21st, 2021
 1. Added colorful thumbnails to the edit templates page

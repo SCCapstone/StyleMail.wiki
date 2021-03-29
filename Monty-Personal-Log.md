@@ -1,3 +1,6 @@
+**March 28th, 2021** 
+Attended weekly group meeting discussing final touches for the milestone due this week. Closed working issues and attached git commits with them.
+
 **March 21st, 2021**
 Continued researching/working on ways to style the pages better and have efficient navigation.
 

@@ -123,6 +123,9 @@ WINTER BREAK
 * Worked on adding functionality to send emails anonymously (secret Santa cards for example) as well as sending emails to multiple recipients  
 
 3/29/21 - 4/4/21  
+* Finished RC1 release  
+* Finished styling sample templates  
+* Completed testing in preparation for quality assurance milestone  
 
 4/5/21 - 4/11/21  
 

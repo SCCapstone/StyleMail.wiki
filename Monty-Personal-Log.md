@@ -1,3 +1,6 @@
+**April 4th, 2021**
+Attended weekly group meeting. Went through and tested our website and each part of it to find and bugs or last minute fixes that are needed.
+
 **March 28th, 2021** 
 Attended weekly group meeting discussing final touches for the milestone due this week. Closed working issues and attached git commits with them.
 

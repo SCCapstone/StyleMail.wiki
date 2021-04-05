@@ -95,10 +95,17 @@
 * Deployed current project to Firebase
 
 ## March 7th, 2021
-* Continued work on fixing issues from beta milestone.
+* Continued work on fixing issues from the beta milestone.
 
 # March 14th, 2021
-* Continued work on fixing issues from beta milestone.
+* Continued work on fixing issues from the beta milestone.
 
 # March 21st, 2021
 * Continued work on fixing issues from beta milestone
+
+# March 28th, 2021
+* Met with team to discuss the RC1 Milestone.
+* Fixed errors throughout app and added some enhancements.
+
+# April 4, 2021
+* Fixed final errors and finished commenting throughout the app.

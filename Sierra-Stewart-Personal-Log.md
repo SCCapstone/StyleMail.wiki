@@ -1,4 +1,8 @@
-# March 14, 2021
+# April 4, 2021
+Attended the team meeting. Finished up CSS and other styling issues for RC1 milestone.
+# March 28, 2021
+Attended the team meeting. Worked on new logo and cosmetic issues.
+# March 21, 2021
 Researching page transitions and other ways to make the website look more professional.
 # March 14, 2021
 Attended the team meeting. Still fixing style issues from the Beta Release and working on RC1 issues.

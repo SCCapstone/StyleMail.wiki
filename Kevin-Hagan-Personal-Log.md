@@ -1,3 +1,8 @@
+# April 4th, 2021
+1. Met with the team to finalize RC1 
+2. Tested website to find last minute bugs
+3. Improved styling on sample templates
+
 # March 28st, 2021
 1. Met with the team to discuss RC1 milestone 
 2. Merged thumbnails into main and fixed some bugs 

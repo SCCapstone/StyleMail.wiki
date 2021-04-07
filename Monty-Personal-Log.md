@@ -1,3 +1,6 @@
+**April 11th, 2021**
+Attended weekly group meeting. Tested Stock Prediction's site and started to find different bugs and enhancements within their project. Put these on their issues tab. Also started working on the website for the Website Milestone release. 
+
 **April 4th, 2021**
 Attended weekly group meeting. Went through and tested our website and each part of it to find and bugs or last minute fixes that are needed.
 

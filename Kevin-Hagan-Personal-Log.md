@@ -1,3 +1,7 @@
+# April 11th, 2021
+1. Met with team to discuss Quality Assurance Milestone 
+2. Searched StockPrediction for bugs 
+
 # April 4th, 2021
 1. Met with the team to finalize RC1 
 2. Tested website to find last minute bugs

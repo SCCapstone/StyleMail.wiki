@@ -128,6 +128,10 @@ WINTER BREAK
 * Completed testing in preparation for quality assurance milestone  
 
 4/5/21 - 4/11/21  
+* Completed quality assurance milestone  
+* Began writing outline with team for final demo video  
+* Began making Github Pages marketing website  
+* Fixed issues created by other team's peer review  
 
 4/12/21 - 4/18/21  
 

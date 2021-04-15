@@ -1,3 +1,6 @@
+**April 18th, 2021**
+Attended weekly group meeting. Continued testing Stock Prediction's project and created issues for them. Fixed issues that were given to us with the QA milestone -- spelling errors and adding checkbox for accepting terms and conditions. Worked on outline for video release.
+
 **April 11th, 2021**
 Attended weekly group meeting. Tested Stock Prediction's site and started to find different bugs and enhancements within their project. Put these on their issues tab. Also started working on the website for the Website Milestone release. Created document to begin outlining for the video release.
 

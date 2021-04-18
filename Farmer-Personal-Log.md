@@ -109,3 +109,10 @@
 
 # April 4, 2021
 * Fixed final errors and finished commenting throughout the app.
+
+# April 11th, 2021
+* Made small changes in style and fixed some small errors.
+
+# April 18th, 2021
+* Continued fixing issues as they roll in for the Quality Assurance milestone.
+* Worked with team to find issues or enhancements for StockPrediction team.

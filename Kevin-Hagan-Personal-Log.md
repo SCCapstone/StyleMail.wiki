@@ -1,3 +1,8 @@
+# April 18th, 2021
+1. Found bugs in StockPrediction
+2. Began creating behavioral tests for the 1.0 Release 
+3. Worked on Script for Demo
+
 # April 11th, 2021
 1. Met with team to discuss Quality Assurance Milestone 
 2. Searched StockPrediction for bugs 

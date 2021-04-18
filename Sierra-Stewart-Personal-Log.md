@@ -1,3 +1,7 @@
+# April 18, 2021
+Tested Stock Prediction's application, and set issue for them to enhance their project. Worked on the final demo outline. Working on QA issue
+# April 11, 2021
+Attended the team meeting. 
 # April 4, 2021
 Attended the team meeting. Finished up CSS and other styling issues for RC1 milestone.
 # March 28, 2021

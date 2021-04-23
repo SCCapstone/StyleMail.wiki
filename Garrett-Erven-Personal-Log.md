@@ -142,7 +142,7 @@ WINTER BREAK
 4/19/21 - 4/25/21  
 * Recorded and uploaded Final Demo Video to YouTube  
 * Embedded Final Demo Video on Website Milestone  
-* Finish 1.0 Release issues  
-* Worked on 2nd Testing Milestone  
+* Finished 1.0 Release issues  
+* Finished 2nd Testing Milestone  
 
 4/26/21 - 5/2/21  

@@ -134,7 +134,12 @@ WINTER BREAK
 * Fixed issues created by other team's peer review  
 
 4/12/21 - 4/18/21  
+* Started outline for final demo video  
+* Finished website milestone  
+* Finished Quality Assurance Milestone issues  
+* Began labeling incoming issues from other team  
 
 4/19/21 - 4/25/21  
+
 
 4/26/21 - 5/2/21  

@@ -1,3 +1,6 @@
+**April 25th, 2021**
+Attended weekly group meeting. Finished the website milestone and the outline for the demo video. Filmed the demo video with group - my part included the persona and demonstration.
+
 **April 18th, 2021**
 Attended weekly group meeting. Continued testing Stock Prediction's project and created issues for them. Fixed issues that were given to us with the QA milestone -- spelling errors and adding checkbox for accepting terms and conditions. Worked on outline for video release.
 

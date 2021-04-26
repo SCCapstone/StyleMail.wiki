@@ -1,5 +1,5 @@
 # April 18, 2021
-Attended the team meeting on April 20th. Worked on and enhanced the script for the video. Created the zoom link for the final demo recording. Working on the issue with moving pages.
+Attended the team meeting on April 20th. Worked on and enhanced the script and outline for the video. Created the zoom link for the final demo recording. I filmed the video with my team members doing the introduction, problem, goals, and closing. Working on the last issue with moving pages.
 # April 18, 2021
 Tested Stock Prediction's application, and set issue for them to enhance their project. Worked on the final demo outline. Working on QA issue
 # April 11, 2021

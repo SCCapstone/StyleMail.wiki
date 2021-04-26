@@ -1,3 +1,7 @@
+# April 25th, 2021
+1. Recorded Final Demo With a team
+2. Created several behavioral tests for 1.0 release 
+
 # April 18th, 2021
 1. Found bugs in StockPrediction
 2. Began creating behavioral tests for the 1.0 Release 

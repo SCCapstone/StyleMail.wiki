@@ -116,3 +116,9 @@
 # April 18th, 2021
 * Continued fixing issues as they roll in for the Quality Assurance milestone.
 * Worked with team to find issues or enhancements for StockPrediction team.
+
+# April 25th, 2021
+* Filmed project video.
+* Finished unit tests.
+* Made small, final changes to the project.
+* Completed peer reviews.

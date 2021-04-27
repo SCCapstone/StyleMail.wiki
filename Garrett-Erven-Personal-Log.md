@@ -146,4 +146,4 @@ WINTER BREAK
 * Finished 2nd Testing Milestone  
 
 4/26/21 - 5/2/21  
-* Submitted final assignments on Monday 4/26  
+* Completed 1.0 release tag and ensured tests were ready on Monday 4/26  
